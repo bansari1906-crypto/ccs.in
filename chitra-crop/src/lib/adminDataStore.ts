@@ -1,11 +1,11 @@
 
 import staticProductCatalog from "@/data/product-catalog.json";
-import officialProductCatalog from "@/data/official-product-catalog.json";
 import { staticBlogs } from "@/data/blogs";
 
 // --- Types ---
 export interface Product {
-  id: number;
+  id: number | string;
+  sku?: string;
   name: string;
   slug: string;
   category: string;
@@ -13,24 +13,46 @@ export interface Product {
   overview?: string;
   description?: string;
   technical_name?: string;
+  technicalName?: string;
   uses?: string;
   target_pests?: string[];
+  targetPests?: string[];
+  targetDiseases?: string[];
+  targetWeeds?: string[];
   suitable_crops?: string[];
+  suitableCrops?: string[];
+  target_crops?: string[];
+  targetCrops?: string[];
   benefits?: string[];
+  key_benefits?: string[];
   dosage?: string;
+  dose?: string;
+  usage_dosage?: string;
   application_method?: string;
+  applicationMethod?: string;
   pack_sizes?: string[];
+  packSizes?: string[];
+  packaging_sizes?: string[];
   storage_instructions?: string;
+  storageInstructions?: string;
   safety_precautions?: string;
+  safetyPrecautions?: string;
   composition?: string;
   active_ingredient?: string;
+  activeIngredient?: string;
   formulation?: string;
   special_features?: string;
+  specialFeatures?: string;
   seo_title?: string;
+  seoTitle?: string;
   seo_description?: string;
+  seoDescription?: string;
   scientific_profile?: string;
+  scientificProfile?: string;
   agronomic_benefits?: string[];
-  safety_measures?: string;
+  agronomicBenefits?: string[];
+  safety_measures?: string | string[];
+  safetyMeasures?: string | string[];
   faqs?: { question: string; answer: string }[];
   is_active: boolean;
 }
@@ -166,51 +188,62 @@ export interface AnalyticsEvent {
   ip?: string;
 }
 
+export const mapCatalogProduct = (p: any, index: number): Product => {
+  const slug = p.slug || String(p.name || `product-${index + 1}`).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+  return {
+    ...p,
+    id: p.id ?? `prod-${slug || index + 1}`,
+    sku: p.sku || p.id || `SKU-${String(index + 1).padStart(4, "0")}`,
+    name: p.name,
+    slug,
+    category: p.category || "INSECTICIDE",
+    images: Array.isArray(p.images) ? p.images : [],
+    overview: p.overview || "",
+    description: p.description || "",
+    technical_name: p.technical_name || p.technicalName || "",
+    technicalName: p.technicalName || p.technical_name || "",
+    uses: p.uses || "",
+    target_pests: p.target_pests || p.targetPests || [],
+    targetPests: p.targetPests || p.target_pests || [],
+    suitable_crops: p.suitable_crops || p.suitableCrops || p.target_crops || p.targetCrops || [],
+    suitableCrops: p.suitableCrops || p.suitable_crops || p.target_crops || p.targetCrops || [],
+    benefits: p.benefits || p.key_benefits || [],
+    dosage: p.dosage || p.dose || p.usage_dosage || "",
+    dose: p.dose || p.dosage || p.usage_dosage || "",
+    application_method: p.application_method || p.applicationMethod || "",
+    applicationMethod: p.applicationMethod || p.application_method || "",
+    pack_sizes: p.pack_sizes || p.packSizes || p.packaging_sizes || [],
+    packSizes: p.packSizes || p.pack_sizes || p.packaging_sizes || [],
+    storage_instructions: p.storage_instructions || p.storageInstructions || "",
+    storageInstructions: p.storageInstructions || p.storage_instructions || "",
+    safety_precautions: p.safety_precautions || p.safetyPrecautions || "",
+    safetyPrecautions: p.safetyPrecautions || p.safety_precautions || "",
+    composition: p.composition || "",
+    active_ingredient: p.active_ingredient || p.activeIngredient || "",
+    activeIngredient: p.activeIngredient || p.active_ingredient || "",
+    formulation: p.formulation || "",
+    special_features: p.special_features || p.specialFeatures || "",
+    specialFeatures: p.specialFeatures || p.special_features || "",
+    seo_title: p.seo_title || p.seoTitle || "",
+    seoTitle: p.seoTitle || p.seo_title || "",
+    seo_description: p.seo_description || p.seoDescription || "",
+    seoDescription: p.seoDescription || p.seo_description || "",
+    scientific_profile: p.scientific_profile || p.scientificProfile || "",
+    agronomic_benefits: p.agronomic_benefits || p.agronomicBenefits || [],
+    safety_measures: p.safety_measures || p.safetyMeasures || "",
+    faqs: p.faqs || [],
+    is_active: p.is_active !== false,
+  };
+};
+
 // --- Initialization ---
 const initializeData = () => {
   // Products
   if (!localStorage.getItem("admin_products")) {
-    const allProducts = [...staticProductCatalog, ...officialProductCatalog];
-    const uniqueProducts: Product[] = [];
-    const seenNames = new Set();
-    
-    allProducts.forEach((p: any, index) => {
-      if (!seenNames.has(p.name.toLowerCase())) {
-        seenNames.add(p.name.toLowerCase());
-        uniqueProducts.push({
-          id: index + 1,
-          name: p.name,
-          slug: p.slug || p.name.toLowerCase().replace(/[^a-z0-9]+/g, "-"),
-          category: p.category || "INSECTICIDE",
-          images: p.images || [],
-          overview: p.overview,
-          description: p.description,
-          technical_name: p.technicalName,
-          uses: p.uses,
-          target_pests: p.targetPests,
-          suitable_crops: p.suitableCrops || p.target_crops,
-          benefits: p.benefits || p.key_benefits,
-          dosage: p.dose,
-          application_method: p.applicationMethod,
-          pack_sizes: p.packSizes,
-          storage_instructions: p.storageInstructions,
-          safety_precautions: p.safetyPrecautions,
-          composition: p.composition,
-          active_ingredient: p.activeIngredient,
-          formulation: p.formulation,
-          special_features: p.specialFeatures,
-          seo_title: p.seoTitle,
-          seo_description: p.seoDescription,
-          scientific_profile: p.scientificProfile,
-          agronomic_benefits: p.agronomicBenefits,
-          safety_measures: p.safetyMeasures,
-          faqs: p.faqs,
-          is_active: true,
-        });
-      }
-    });
-    
-    localStorage.setItem("admin_products", JSON.stringify(uniqueProducts));
+    const initializedProducts: Product[] = (staticProductCatalog as any[]).map((p, index) =>
+      mapCatalogProduct(p, index)
+    );
+    localStorage.setItem("admin_products", JSON.stringify(initializedProducts));
   }
 
   // Categories
@@ -283,17 +316,91 @@ const initializeData = () => {
 initializeData();
 
 // --- Helpers ---
-const getNextId = (items: { id: number }[]) => {
-  return items.length > 0 ? Math.max(...items.map((i) => i.id)) + 1 : 1;
+const getNextId = (items: { id: number | string }[]): number => {
+  const numericIds = items
+    .map((i) => (typeof i.id === "number" ? i.id : Number(i.id)))
+    .filter((n) => Number.isFinite(n));
+  return numericIds.length > 0 ? Math.max(...numericIds) + 1 : 1;
 };
+
+export interface ProductBackup {
+  id: string;
+  created_at: string;
+  reason: string;
+  count: number;
+  products: Product[];
+}
 
 // --- Product Functions ---
 export const getProducts = (): Product[] => {
-  return JSON.parse(localStorage.getItem("admin_products") || "[]");
+  try {
+    const raw = localStorage.getItem("admin_products");
+    if (!raw) {
+      const initialized = (staticProductCatalog as any[]).map((p, index) => mapCatalogProduct(p, index));
+      localStorage.setItem("admin_products", JSON.stringify(initialized));
+      return initialized;
+    }
+    const parsed = JSON.parse(raw);
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return (staticProductCatalog as any[]).map((p, index) => mapCatalogProduct(p, index));
+  }
+};
+
+export const getPublicProducts = (): Product[] => {
+  return getProducts().filter((p) => p.is_active !== false);
 };
 
 export const saveProducts = (products: Product[]) => {
   localStorage.setItem("admin_products", JSON.stringify(products));
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new CustomEvent("products_updated", { detail: products }));
+    window.dispatchEvent(new Event("storage"));
+  }
+};
+
+export const createProductsBackup = (reason = "Manual backup"): ProductBackup => {
+  const current = getProducts();
+  const backup: ProductBackup = {
+    id: `backup-${Date.now()}`,
+    created_at: new Date().toISOString(),
+    reason,
+    count: current.length,
+    products: current,
+  };
+  try {
+    const existingRaw = localStorage.getItem("admin_products_backups");
+    const existing: ProductBackup[] = existingRaw ? JSON.parse(existingRaw) : [];
+    // Keep last 5 backups to avoid exceeding localStorage quota
+    const updated = [backup, ...(Array.isArray(existing) ? existing : [])].slice(0, 5);
+    localStorage.setItem("admin_products_backups", JSON.stringify(updated));
+  } catch {
+    // If quota is tight, store only the latest backup
+    try {
+      localStorage.setItem("admin_products_backups", JSON.stringify([backup]));
+    } catch {
+      // Ignore storage quota failure for backup metadata
+    }
+  }
+  return backup;
+};
+
+export const getProductsBackups = (): ProductBackup[] => {
+  try {
+    const raw = localStorage.getItem("admin_products_backups");
+    const parsed = raw ? JSON.parse(raw) : [];
+    return Array.isArray(parsed) ? parsed : [];
+  } catch {
+    return [];
+  }
+};
+
+export const restoreProductsBackup = (backupId: string): boolean => {
+  const backups = getProductsBackups();
+  const match = backups.find((b) => b.id === backupId);
+  if (!match) return false;
+  saveProducts(match.products);
+  return true;
 };
 
 // --- Category Functions ---

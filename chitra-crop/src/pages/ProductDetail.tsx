@@ -4,7 +4,7 @@ import { Link, useParams } from "react-router-dom";
 import { MessageSquare, ArrowLeft, Download, CheckCircle, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { SeoSchema } from "@/components/SeoSchema";
-import staticProductCatalog from "@/data/product-catalog.json";
+import { getPublicProducts, Product } from "@/lib/adminDataStore";
 import { resolveAsset } from "@/lib/assetMap";
 
 const toArray = (value: unknown): string[] => {
@@ -20,8 +20,19 @@ const toArray = (value: unknown): string[] => {
 const ProductDetail = () => {
   const params = useParams();
   const slug = params.slug || params.categoryOrSlug;
-  const products = staticProductCatalog;
+  const [products, setProducts] = useState<Product[]>(() => getPublicProducts());
   const siteUrl = "https://chitracropscience.in";
+
+  useEffect(() => {
+    const refresh = () => setProducts(getPublicProducts());
+    window.addEventListener("products_updated", refresh);
+    window.addEventListener("storage", refresh);
+    return () => {
+      window.removeEventListener("products_updated", refresh);
+      window.removeEventListener("storage", refresh);
+    };
+  }, []);
+
   const product = useMemo(
     () => products.find((p: any) => p.slug === slug) || null,
     [products, slug]

@@ -1360,7 +1360,7 @@
     "faqs": [],
     "related_products": [],
     "name": "Azotech",
-    "category": "Fungicide",
+    "category": "FUNGICIDE",
     "technicalName": "Azoxystrobin 23% SC",
     "productType": "Systemic Fungicide",
     "formulation": "SC",
@@ -1531,7 +1531,7 @@
     "faqs": [],
     "related_products": [],
     "name": "AZTRIX",
-    "category": "Fungicide",
+    "category": "FUNGICIDE",
     "technicalName": "Azoxystrobin 16.7% + Tricyclazole 33.3% SC",
     "formulation": "SC",
     "targetDiseases": [
@@ -3170,7 +3170,7 @@
     "images": [
       "/products/ccs carb ultra.jpeg"
     ],
-    "category": "Bio Stimulant",
+    "category": "PGR",
     "subcategory": "",
     "overview": "Plant Immunity Booster / Bio Stimulant",
     "description": "CCS-CARB ULTRA from Chitra Crop Science.",
@@ -3211,7 +3211,7 @@
     "id": "prod-ccs-neem-100",
     "name": "CCS-NEEM 100",
     "images": [
-      "/products/ccsneem100.jpeg"
+      "/products/ccs neem100.jpeg"
     ],
     "category": "INSECTICIDE",
     "subcategory": "INSECTICIDE",
@@ -3339,60 +3339,6 @@
       "Mites",
       "Army Worms",
       "Caterpillars"
-    ]
-  },
-  {
-    "slug": "ccs-neem100",
-    "id": "prod-ccs-neem100",
-    "name": "CCS-NEEM100",
-    "images": [
-      "/products/ccs neem100.jpeg"
-    ],
-    "category": "Bio Insecticide",
-    "subcategory": "",
-    "overview": "Neem Based Bio Insecticide",
-    "description": "CCS-NEEM100 from Chitra Crop Science.",
-    "key_benefits": [
-      "High quality formulation",
-      "Excellent effectiveness",
-      "Trusted brand"
-    ],
-    "usage_dosage": "2.0 ml to 3.0 ml per liter of water.",
-    "target_crops": [
-      "All Crops"
-    ],
-    "application_method": "Foliar spray / Soil application",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "What is the recommended dosage?",
-        "answer": "2.0 ml to 3.0 ml per liter of water."
-      },
-      {
-        "question": "Which crops is this suitable for?",
-        "answer": "This product is suitable for a wide range of field and horticultural crops."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Neem Seed Kernel Based EC containing Azadirachtin 1% (10000 ppm min.)",
-    "formulation": "EC",
-    "productType": "Botanical Insecticide",
-    "targetPests": [
-      "Aphids",
-      "Whiteflies",
-      "Caterpillars"
-    ],
-    "targetCrops": [
-      "Vegetables",
-      "Fruits",
-      "Cotton"
-    ],
-    "keyBenefits": [
-      "Eco-friendly",
-      "Organic pest management"
     ]
   },
   {
@@ -3660,145 +3606,6 @@
       "Chilli",
       "Tomato",
       "Brinjal"
-    ]
-  },
-  {
-    "slug": "chit-hexa",
-    "id": "prod-chit-hexa",
-    "name": "CHIT HEXA",
-    "images": [
-      "/products/chithexa.jpeg"
-    ],
-    "category": "FUNGICIDE",
-    "subcategory": "FUNGICIDE",
-    "overview": "A liquid suspension of hexaconazole for control of powdery mildew, rust, and other fungal diseases.",
-    "description": "A liquid suspension of hexaconazole for control of powdery mildew, rust, and other fungal diseases.",
-    "key_benefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "usage_dosage": "200-400 ml Per Acre",
-    "target_crops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
-    ],
-    "application_method": "Foliar Spray",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "When should I apply this fungicide?",
-        "answer": "Apply at disease onset or as a preventive measure at key crop growth stages."
-      },
-      {
-        "question": "How many sprays are recommended?",
-        "answer": "2-3 sprays at 10-15 day intervals depending on disease severity."
-      },
-      {
-        "question": "Can I mix it with insecticides?",
-        "answer": "Compatible with most insecticides. Perform a jar compatibility test before mixing."
-      },
-      {
-        "question": "Is it safe for beneficial insects?",
-        "answer": "Follow label directions; generally has low impact on beneficial insects."
-      },
-      {
-        "question": "What is the re-entry interval after application?",
-        "answer": "Wait at least 24 hours before re-entering the treated field."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Hexaconazole 5% SC",
-    "packSizes": [
-      "100 ml",
-      "250 ml",
-      "500 ml",
-      "1 Ltr"
-    ],
-    "composition": "Hexaconazole 5% SC",
-    "activeIngredient": "Hexaconazole 5% SC",
-    "productType": "FUNGICIDE",
-    "formulation": "SC",
-    "dose": "200-400 ml Per Acre",
-    "applicationMethod": "Foliar Spray",
-    "packaging_sizes": "100 ml, 250 ml, 500 ml, 1 Ltr",
-    "seoTitle": "CHIT HEXA - Hexaconazole 5 FUNGICIDE | Chitra Crop Science",
-    "seoDescription": "Buy CHIT HEXA (Hexaconazole 5% SC) - a trusted fungicide by Chitra Crop Science. Recommended dose: 200-400 ml Per Acre. Available in 100 ml, 250 ml, 500 ml, 1 L",
-    "benefits": [
-      "Active ingredient: Hexaconazole 5% SC",
-      "Preventive and curative fungal disease control",
-      "Systemic and/or contact action",
-      "Rainfast formulation for lasting protection",
-      "Suitable for foliar spray"
-    ],
-    "keyBenefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "agronomicBenefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "targetCrops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
-    ],
-    "suitableCrops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
-    ],
-    "targetDiseases": [
-      "Powdery Mildew",
-      "Downy Mildew",
-      "Blast",
-      "Early Blight",
-      "Late Blight",
-      "Rust",
-      "Anthracnose",
-      "Leaf Spot",
-      "Sheath Blight",
-      "Scab"
     ]
   },
   {
@@ -4624,7 +4431,7 @@
     "faqs": [],
     "related_products": [],
     "name": "CHITHEXA",
-    "category": "Fungicide",
+    "category": "FUNGICIDE",
     "technicalName": "Hexaconazole 5% SC",
     "formulation": "SC",
     "productType": "Systemic Fungicide",
@@ -8076,9 +7883,9 @@
     "id": "prod-chitra-npk",
     "name": "CHITRA NPK",
     "images": [
-      "/products/chitranpk.jpeg"
+      "/products/chitra npk 13 40 13.jpeg"
     ],
-    "category": "Imported Fertilizer",
+    "category": "FERTILIZER",
     "subcategory": "",
     "overview": "Imported Fertilizer product from Chitra Crop Science.",
     "description": "CHITRA NPK is a high-quality Imported Fertilizer from Chitra Crop Science.",
@@ -8783,7 +8590,7 @@
     "images": [
       "/products/chitra sarthi.jpeg"
     ],
-    "category": "Fungicide",
+    "category": "FUNGICIDE",
     "subcategory": "",
     "overview": "Biological fungicide for crop disease protection and plant health improvement.",
     "description": "CHITRA SARTHI is a biological fungicide for crop disease protection and plant health improvement.",
@@ -9490,140 +9297,6 @@
       "Calcium deficiency",
       "Magnesium deficiency",
       "Micronutrient deficiency"
-    ]
-  },
-  {
-    "slug": "chitra-zincoox",
-    "id": "prod-chitra-zincoox",
-    "name": "CHITRA ZINCOOX",
-    "images": [
-      "/products/chitra zincoox.jpeg"
-    ],
-    "category": "FERTILIZER",
-    "subcategory": "LIQUID FERTILIZER",
-    "overview": "A high-analysis zinc suspension for foliar spray correction of zinc deficiency in crops.",
-    "description": "A high-analysis zinc suspension for foliar spray correction of zinc deficiency in crops.",
-    "key_benefits": [
-      "Corrects nutrient deficiency quickly",
-      "Improves crop yield and quality",
-      "Suitable for all crops and soil types",
-      "Compatible with drip irrigation systems",
-      "Enhances crop visual appearance and market value"
-    ],
-    "usage_dosage": "250 ml Per Acre",
-    "target_crops": [
-      "All field crops: Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Sugarcane",
-      "Groundnut",
-      "Soybean",
-      "Horticulture crops"
-    ],
-    "application_method": "Drip irrigation or Foliar Spray",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "How should I apply this fertilizer?",
-        "answer": "Dissolve in water and apply through drip irrigation or foliar spray as recommended."
-      },
-      {
-        "question": "Can I mix it with other fertilizers?",
-        "answer": "Check compatibility before mixing. Avoid mixing calcium with sulphate/phosphate fertilizers."
-      },
-      {
-        "question": "At what growth stage should I apply?",
-        "answer": "Apply during active growth stages - vegetative, flowering, and fruit development."
-      },
-      {
-        "question": "Is it safe for all soil types?",
-        "answer": "Yes, suitable for all soil types when used at recommended rates."
-      },
-      {
-        "question": "How soon will I see results?",
-        "answer": "Foliar-applied nutrients show response within 5-7 days; soil application within 10-14 days."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Zinc Oxide Suspension 39.5% Zn",
-    "formulation": "Suspension",
-    "uses": [
-      "Nutrient deficiencies: Nitrogen deficiency",
-      "Phosphorus deficiency",
-      "Potassium deficiency",
-      "Calcium deficiency",
-      "Magnesium deficiency",
-      "Micronutrient deficiency"
-    ],
-    "benefits": [
-      "Active ingredient / Nutrient composition: Zinc Oxide Suspension 39.5% Zn",
-      "Highly water-soluble for drip or foliar application",
-      "Rapidly available nutrients for quick crop response",
-      "Free of chloride contaminants (where applicable)",
-      "Imported quality raw materials"
-    ],
-    "suitableCrops": [
-      "All field crops: Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Sugarcane",
-      "Groundnut",
-      "Soybean",
-      "Horticulture crops"
-    ],
-    "dose": "250 ml Per Acre",
-    "applicationMethod": "Drip irrigation or Foliar Spray",
-    "packSizes": [
-      "100 ml",
-      "250 ml",
-      "500 ml",
-      "1 Ltr"
-    ],
-    "seoTitle": "CHITRA ZINCOOX - Zinc Oxide Suspension 39.5 LIQUID FERTILIZER | Chitra",
-    "seoDescription": "Buy CHITRA ZINCOOX (Zinc Oxide Suspension 39.5% Zn) - a trusted liquid fertilizer by Chitra Crop Science. Recommended dose: 250 ml Per Acre. Available in 100 ml",
-    "targetPests": [],
-    "userProductName": "CHITRA ZINCOOX",
-    "composition": "Zinc Oxide Suspension 39.5% Zn",
-    "activeIngredient": "Zinc Oxide Suspension 39.5% Zn",
-    "productType": "LIQUID FERTILIZER",
-    "packaging_sizes": "100 ml, 250 ml, 500 ml, 1 Ltr",
-    "keyBenefits": [
-      "Corrects nutrient deficiency quickly",
-      "Improves crop yield and quality",
-      "Suitable for all crops and soil types",
-      "Compatible with drip irrigation systems",
-      "Enhances crop visual appearance and market value"
-    ],
-    "agronomicBenefits": [
-      "Corrects nutrient deficiency quickly",
-      "Improves crop yield and quality",
-      "Suitable for all crops and soil types",
-      "Compatible with drip irrigation systems",
-      "Enhances crop visual appearance and market value"
-    ],
-    "targetCrops": [
-      "All field crops: Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Sugarcane",
-      "Groundnut",
-      "Soybean",
-      "Horticulture crops"
     ]
   },
   {
@@ -11243,139 +10916,6 @@
     ]
   },
   {
-    "slug": "dr-root-raja",
-    "id": "prod-dr-root-raja",
-    "name": "DR. ROOT RAJA",
-    "images": [
-      "/products/drrootraja.jpeg"
-    ],
-    "category": "PGR",
-    "subcategory": "PGR",
-    "overview": "An organically derived nematicide for management of plant-parasitic nematodes without chemical residues.",
-    "description": "An organically derived nematicide for management of plant-parasitic nematodes without chemical residues.",
-    "key_benefits": [
-      "Enhances crop vigour and productivity",
-      "Improves flowering, fruit set, and quality",
-      "Reduces physiological stress in crops",
-      "Boosts plant immunity and nutrient efficiency",
-      "Cost-effective yield enhancement tool"
-    ],
-    "usage_dosage": "100 gm Per Acre",
-    "target_crops": [
-      "Cotton",
-      "Soybean",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Vegetables",
-      "Fruits",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Pulses",
-      "Sugarcane"
-    ],
-    "application_method": "Soil Application",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "When should this PGR be applied?",
-        "answer": "Apply at vegetative, flowering, or fruiting stage as directed on the label."
-      },
-      {
-        "question": "Can it be mixed with fertilizers?",
-        "answer": "Generally compatible with foliar fertilizers. Perform a compatibility test before mixing."
-      },
-      {
-        "question": "How many applications are recommended?",
-        "answer": "1-3 applications depending on crop stage and crop response."
-      },
-      {
-        "question": "Will overdose cause any harm?",
-        "answer": "Strictly follow recommended doses. Overdose can cause phytotoxicity."
-      },
-      {
-        "question": "Is it suitable for organic farming?",
-        "answer": "Bio-stimulant variants may qualify; check product certification."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Organic Nematicide",
-    "packSizes": [
-      "100 Gm",
-      "250 Gm",
-      "500 Gm",
-      "1 Kg"
-    ],
-    "composition": "Organic Nematicide",
-    "activeIngredient": "Organic Nematicide",
-    "productType": "PGR",
-    "dose": "100 gm Per Acre",
-    "applicationMethod": "Soil Application",
-    "packaging_sizes": "100 Gm, 250 Gm, 500 Gm, 1 Kg",
-    "seoTitle": "Dr. ROOT RAJA - Organic Nematicide PGR | Chitra Crop Science",
-    "seoDescription": "Buy Dr. ROOT RAJA (Organic Nematicide) - a trusted pgr by Chitra Crop Science. Recommended dose: 100 gm Per Acre. Available in 100 Gm, 250 Gm, 500 Gm, 1 Kg. Eff",
-    "benefits": [
-      "Active ingredient: Organic Nematicide",
-      "Promotes plant growth, flowering, and/or fruiting",
-      "Improves nutrient uptake and stress tolerance",
-      "Compatible with most agrochemicals",
-      "Suitable for foliar or soil application"
-    ],
-    "keyBenefits": [
-      "Enhances crop vigour and productivity",
-      "Improves flowering, fruit set, and quality",
-      "Reduces physiological stress in crops",
-      "Boosts plant immunity and nutrient efficiency",
-      "Cost-effective yield enhancement tool"
-    ],
-    "agronomicBenefits": [
-      "Enhances crop vigour and productivity",
-      "Improves flowering, fruit set, and quality",
-      "Reduces physiological stress in crops",
-      "Boosts plant immunity and nutrient efficiency",
-      "Cost-effective yield enhancement tool"
-    ],
-    "targetCrops": [
-      "Cotton",
-      "Soybean",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Vegetables",
-      "Fruits",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Pulses",
-      "Sugarcane"
-    ],
-    "suitableCrops": [
-      "Cotton",
-      "Soybean",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Vegetables",
-      "Fruits",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Pulses",
-      "Sugarcane"
-    ],
-    "uses": [
-      "Physiological disorders",
-      "Nutrient deficiencies",
-      "Poor flowering",
-      "Low fruit set",
-      "Stress conditions"
-    ]
-  },
-  {
     "slug": "dualstrike-gr",
     "id": "prod-dualstrike-gr",
     "name": "DUALSTRIKE GR",
@@ -11783,146 +11323,10 @@
   },
   {
     "slug": "fimida-40",
-    "id": "prod_fimida_40",
-    "name": "FIMIDA-40",
-    "images": [
-      "/products/fimida-40.jpeg"
-    ],
-    "category": "INSECTICIDE",
-    "subcategory": "INSECTICIDE",
-    "overview": "A concentrated dual-mode seed treatment combining phenylpyrazole and neonicotinoid chemistry for comprehensive early-season pest protection.",
-    "description": "A concentrated dual-mode seed treatment combining phenylpyrazole and neonicotinoid chemistry for comprehensive early-season pest protection.",
-    "key_benefits": [
-      "Effective control of major sucking and chewing pests",
-      "Protects crop yield and quality",
-      "Easy to mix and apply",
-      "Economical and cost-effective pest management",
-      "Reduces pest pressure across the crop cycle"
-    ],
-    "usage_dosage": "80-100 Gm Per Acre",
-    "target_crops": [
-      "Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Soybean",
-      "Vegetables",
-      "Pulses",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Brinjal"
-    ],
-    "application_method": "Foliar Spray",
-    "safety_precautions": "Toxic to fish and aquatic organisms. Wear full PPE.",
-    "storage_instructions": "Store in cool dry place away from children",
-    "faqs": [
-      {
-        "question": "When should I spray this insecticide?",
-        "answer": "Spray at first sign of pest infestation or as a preventive measure at critical crop stages."
-      },
-      {
-        "question": "Can it be mixed with fungicides?",
-        "answer": "Generally compatible with most fungicides. Always do a jar test before mixing."
-      },
-      {
-        "question": "What safety precautions should I follow?",
-        "answer": "Wear protective clothing, gloves, and mask during application. Wash hands after use."
-      },
-      {
-        "question": "How many days after spraying can I harvest?",
-        "answer": "Follow the pre-harvest interval mentioned on the product label."
-      },
-      {
-        "question": "Is it harmful to bees?",
-        "answer": "Avoid spraying during flowering hours. Apply in the morning or evening."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "scientificOverview": "Dual mode of action: Fipronil blocks GABA-gated chloride channels\n(contact/stomach poison); Imidacloprid acts on nicotinic acetylcholine\nreceptors (systemic). Combined action provides resistance management\nand broad-spectrum efficacy.",
-    "benefits": [
-      "Active ingredient: Fipronil 40% + Imidacloprid 40% WG",
-      "Fast knockdown and long-lasting residual control",
-      "Suitable for foliar spray application",
-      "Broad-spectrum pest management",
-      "Trusted Chitra Crop Science formulation"
-    ],
-    "applicationMethod": "Foliar Spray",
-    "technicalName": "Fipronil 40% + Imidacloprid 40% WG",
-    "productType": "Systemic & Contact Insecticide",
-    "formulation": "WG",
-    "targetPests": [
-      "Aphids",
-      "Whiteflies",
-      "Thrips",
-      "Jassids",
-      "Bollworms",
-      "Stem Borers",
-      "Leaf Miners",
-      "Mites",
-      "Army Worms",
-      "Caterpillars"
-    ],
-    "packSizes": [
-      "40 Gm",
-      "100 Gm",
-      "250 Gm"
-    ],
-    "composition": "Fipronil 40% + Imidacloprid 40% WG",
-    "activeIngredient": "Fipronil 40% + Imidacloprid 40% WG",
-    "dose": "80-100 Gm Per Acre",
-    "packaging_sizes": "40 Gm, 100 Gm, 250 Gm",
-    "seoTitle": "FIMIDA-40 - Fipronil 40 INSECTICIDE | Chitra Crop Science",
-    "seoDescription": "Buy FIMIDA-40 (Fipronil 40% + Imidacloprid 40% WG) - a trusted insecticide by Chitra Crop Science. Recommended dose: 80-100 Gm Per Acre. Available in 40 Gm, 100",
-    "keyBenefits": [
-      "Effective control of major sucking and chewing pests",
-      "Protects crop yield and quality",
-      "Easy to mix and apply",
-      "Economical and cost-effective pest management",
-      "Reduces pest pressure across the crop cycle"
-    ],
-    "agronomicBenefits": [
-      "Effective control of major sucking and chewing pests",
-      "Protects crop yield and quality",
-      "Easy to mix and apply",
-      "Economical and cost-effective pest management",
-      "Reduces pest pressure across the crop cycle"
-    ],
-    "targetCrops": [
-      "Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Soybean",
-      "Vegetables",
-      "Pulses",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Brinjal"
-    ],
-    "suitableCrops": [
-      "Cotton",
-      "Wheat",
-      "Rice",
-      "Maize",
-      "Soybean",
-      "Vegetables",
-      "Pulses",
-      "Groundnut",
-      "Chilli",
-      "Tomato",
-      "Brinjal"
-    ]
-  },
-  {
-    "slug": "fimida-40",
     "id": "prod-fimida-40",
     "name": "FIMIDA-40",
     "images": [
-      "/products/fimida40.jpeg"
+      "/products/fimida-40.jpeg"
     ],
     "category": "INSECTICIDE",
     "subcategory": "INSECTICIDE",
@@ -12057,7 +11461,7 @@
     "id": "prod-flo-avtar",
     "name": "FLO-AVTAR",
     "images": [
-      "/products/floavtar.jpeg"
+      "/products/flo avtar.jpeg"
     ],
     "category": "PGR",
     "subcategory": "PGR",
@@ -12839,7 +12243,7 @@
     "id": "prod-hariyali-sulf-80-fungicide",
     "name": "HARIYALI SULF-80 (FUNGICIDE)",
     "images": [
-      "/products/hariyalisulf80fungicide.jpeg"
+      "/products/hariyali sulf 80.jpeg"
     ],
     "category": "FUNGICIDE",
     "subcategory": "FUNGICIDE",
@@ -16069,7 +15473,7 @@
     "id": "prod-pridezole-seed-treatment",
     "name": "PRIDEZOLE (SEED TREATMENT)",
     "images": [
-      "/products/pridezoleseedtreatment.jpeg"
+      "/products/pridezole.jpeg"
     ],
     "category": "INSECTICIDE",
     "subcategory": "INSECTICIDE / FUNGICIDE",
@@ -16328,145 +15732,6 @@
       "250 ml",
       "500 ml",
       "1 Ltr"
-    ],
-    "targetDiseases": [
-      "Powdery Mildew",
-      "Downy Mildew",
-      "Blast",
-      "Early Blight",
-      "Late Blight",
-      "Rust",
-      "Anthracnose",
-      "Leaf Spot",
-      "Sheath Blight",
-      "Scab"
-    ]
-  },
-  {
-    "slug": "pro-valida",
-    "id": "prod-pro-valida",
-    "name": "PRO-VALIDA",
-    "images": [
-      "/products/provalida.jpeg"
-    ],
-    "category": "FUNGICIDE",
-    "subcategory": "FUNGICIDE",
-    "overview": "A biological fungicide effective against sheath blight of rice through antibiotic action.",
-    "description": "A biological fungicide effective against sheath blight of rice through antibiotic action.",
-    "key_benefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "usage_dosage": "300-400 ml Per Acre",
-    "target_crops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
-    ],
-    "application_method": "Foliar Spray",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "When should I apply this fungicide?",
-        "answer": "Apply at disease onset or as a preventive measure at key crop growth stages."
-      },
-      {
-        "question": "How many sprays are recommended?",
-        "answer": "2-3 sprays at 10-15 day intervals depending on disease severity."
-      },
-      {
-        "question": "Can I mix it with insecticides?",
-        "answer": "Compatible with most insecticides. Perform a jar compatibility test before mixing."
-      },
-      {
-        "question": "Is it safe for beneficial insects?",
-        "answer": "Follow label directions; generally has low impact on beneficial insects."
-      },
-      {
-        "question": "What is the re-entry interval after application?",
-        "answer": "Wait at least 24 hours before re-entering the treated field."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Validamycin 3% SL",
-    "packSizes": [
-      "100 ml",
-      "250 ml",
-      "500 ml",
-      "1 Ltr"
-    ],
-    "composition": "Validamycin 3% SL",
-    "activeIngredient": "Validamycin 3% SL",
-    "productType": "FUNGICIDE",
-    "formulation": "SL",
-    "dose": "300-400 ml Per Acre",
-    "applicationMethod": "Foliar Spray",
-    "packaging_sizes": "100 ml, 250 ml, 500 ml, 1 Ltr",
-    "seoTitle": "PRO-VALIDA - Validamycin 3 FUNGICIDE | Chitra Crop Science",
-    "seoDescription": "Buy PRO-VALIDA (Validamycin 3% SL) - a trusted fungicide by Chitra Crop Science. Recommended dose: 300-400 ml Per Acre. Available in 100 ml, 250 ml, 500 ml, 1 L",
-    "benefits": [
-      "Active ingredient: Validamycin 3% SL",
-      "Preventive and curative fungal disease control",
-      "Systemic and/or contact action",
-      "Rainfast formulation for lasting protection",
-      "Suitable for foliar spray"
-    ],
-    "keyBenefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "agronomicBenefits": [
-      "Protects crops from major fungal diseases",
-      "Reduces yield losses due to disease",
-      "Improves crop appearance and marketability",
-      "Easy-to-use formulation",
-      "Trusted by farmers across India"
-    ],
-    "targetCrops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
-    ],
-    "suitableCrops": [
-      "Rice",
-      "Wheat",
-      "Cotton",
-      "Vegetables",
-      "Fruits",
-      "Pulses",
-      "Groundnut",
-      "Soybean",
-      "Sugarcane",
-      "Chilli",
-      "Tomato",
-      "Potato"
     ],
     "targetDiseases": [
       "Powdery Mildew",
@@ -16743,55 +16008,11 @@
     ]
   },
   {
-    "slug": "quizfop-10-herbicide-listing",
-    "id": "prod-quizfop-10-herbicide-listing",
-    "name": "QUIZFOP-10 (Herbicide listing)",
-    "images": [
-      "/products/quizfop10herbicidelisting.jpeg"
-    ],
-    "category": "HERBICIDE",
-    "subcategory": "",
-    "overview": "HERBICIDE product from Chitra Crop Science.",
-    "description": "QUIZFOP-10 (Herbicide listing) is a high-quality HERBICIDE from Chitra Crop Science.",
-    "key_benefits": [
-      "High quality formulation",
-      "Excellent effectiveness",
-      "Trusted brand"
-    ],
-    "usage_dosage": "150 to 180 ml Per Acre",
-    "target_crops": [
-      "All Crops"
-    ],
-    "application_method": "Foliar spray / Soil application",
-    "safety_precautions": "Use protective gear. Keep away from children.",
-    "storage_instructions": "Store in cool, dry place.",
-    "faqs": [
-      {
-        "question": "What is the recommended dosage?",
-        "answer": "150 to 180 ml Per Acre"
-      },
-      {
-        "question": "Which crops is this suitable for?",
-        "answer": "This product is suitable for a wide range of field and horticultural crops."
-      }
-    ],
-    "related_products": [],
-    "price": 0,
-    "featured": false,
-    "technicalName": "Quizalofop-ethyl 10% EC",
-    "packSizes": [
-      "100 ml",
-      "250 ml",
-      "500 ml",
-      "1 Ltr"
-    ]
-  },
-  {
     "slug": "root-raja",
     "id": "prod-root-raja",
     "name": "ROOT RAJA",
     "images": [
-      "/products/rootraja.jpeg"
+      "/products/root raja.jpeg"
     ],
     "category": "PGR",
     "subcategory": "PGR",
@@ -17615,7 +16836,7 @@
     "id": "prod-storage",
     "name": "STORAGE",
     "images": [
-      "/products/storage.jpeg"
+      "/products/super storage.jpeg"
     ],
     "category": "PGR",
     "subcategory": "PGR",
@@ -17872,7 +17093,7 @@
     "images": [
       "/products/super storage.jpeg"
     ],
-    "category": "Crop Protection",
+    "category": "PGR",
     "subcategory": "",
     "overview": "Crop Protection",
     "description": "SUPER STORAGE from Chitra Crop Science.",
@@ -18965,6 +18186,436 @@
       "Poor flowering",
       "Low fruit set",
       "Stress conditions"
+    ]
+  },
+  {
+    "id": "prod-difine-25",
+    "name": "DIFINE-25",
+    "slug": "difine-25",
+    "category": "FUNGICIDE",
+    "subcategory": "SYSTEMIC FUNGICIDE",
+    "images": [
+      "/products/difine-25.jpeg"
+    ],
+    "overview": "Systemic fungicide for broad-spectrum disease management.",
+    "description": "Systemic fungicide for broad-spectrum disease management.",
+    "composition": "Difenoconazole 25% EC",
+    "key_benefits": [
+      "Systemic action",
+      "Preventive and curative effect",
+      "Long disease protection"
+    ],
+    "usage_dosage": "200–300 ml per acre",
+    "target_crops": [
+      "Chilli",
+      "Tomato",
+      "Grapes",
+      "Mango",
+      "Groundnut"
+    ],
+    "target_diseases": [
+      "Powdery mildew",
+      "Anthracnose",
+      "Leaf spot",
+      "Fruit rot",
+      "Scab"
+    ],
+    "application_method": "Manufacturer Confirmation Required",
+    "pack_sizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml",
+      "1 Litre"
+    ],
+    "safety_precautions": "Manufacturer Confirmation Required",
+    "storage_instructions": "Manufacturer Confirmation Required",
+    "faqs": [],
+    "related_products": [],
+    "featured": false,
+    "stock": 0,
+    "technicalName": "Difenoconazole 25% EC",
+    "formulation": "EC",
+    "activeIngredient": "Difenoconazole",
+    "uses": "Leaf spot, anthracnose and powdery mildew control.",
+    "benefits": [
+      "Long residual protection",
+      "Excellent systemic action"
+    ],
+    "suitableCrops": [
+      "Fruits",
+      "Vegetables"
+    ],
+    "applicationMethod": "Foliar Spray",
+    "dose": "200–300 ml per acre",
+    "packSizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml"
+    ],
+    "seoTitle": "DIFINE-25 Fungicide",
+    "seoDescription": "Difenoconazole fungicide for fungal disease management.",
+    "scientificProfile": "Scientific profile for DIFINE-25. Active ingredients and formulation designed for maximum efficacy.",
+    "agronomicBenefits": [
+      "Long residual protection",
+      "Excellent systemic action"
+    ],
+    "safetyMeasures": "Manufacturer Confirmation Required",
+    "storageInstructions": "Manufacturer Confirmation Required"
+  },
+  {
+    "id": "prod-clean-n-clear",
+    "name": "CLEAN N CLEAR",
+    "slug": "clean-n-clear",
+    "category": "PGR",
+    "subcategory": "SELECTIVE POST-EMERGENCE HERBICIDE",
+    "images": [
+      "/products/clean n clear.jpeg"
+    ],
+    "overview": "Agricultural adjuvant for improving spray coverage and pesticide performance.",
+    "description": "Agricultural adjuvant for improving spray coverage and pesticide performance.",
+    "composition": "Halosulfuron Methyl 5% + Atrazine 48% WG",
+    "key_benefits": [
+      "Excellent nut grass control",
+      "Long residual effect",
+      "Broad-spectrum weed management",
+      "Improves crop growth by reducing weed competition"
+    ],
+    "usage_dosage": "350–450 gm per acre",
+    "target_crops": [
+      "Maize",
+      "Sugarcane"
+    ],
+    "target_weeds": [
+      "Cyperus rotundus (Nut grass)",
+      "Broadleaf weeds",
+      "Sedges",
+      "Annual grassy weeds"
+    ],
+    "application_method": "Manufacturer Confirmation Required",
+    "pack_sizes": [
+      "100 gm",
+      "250 gm",
+      "500 gm"
+    ],
+    "safety_precautions": "Manufacturer Confirmation Required",
+    "storage_instructions": "Manufacturer Confirmation Required",
+    "faqs": [],
+    "related_products": [],
+    "featured": false,
+    "stock": 0,
+    "technicalName": "Sticker Spreader Activator",
+    "formulation": "Liquid",
+    "uses": "Spray spreading and sticking enhancement.",
+    "benefits": [
+      "Improves spray efficiency",
+      "Better chemical absorption"
+    ],
+    "suitableCrops": [
+      "All Crops"
+    ],
+    "dose": "5–10 ml per pump",
+    "applicationMethod": "Tank Mix Spray",
+    "packSizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml"
+    ],
+    "seoTitle": "CLEAN N CLEAR Spray Adjuvant",
+    "seoDescription": "Sticker spreader for improved agricultural spray performance.",
+    "targetPests": [],
+    "userProductName": "CLEAN N CLEAR",
+    "scientificProfile": "Scientific profile for CLEAN N CLEAR. Active ingredients and formulation designed for maximum efficacy.",
+    "agronomicBenefits": [
+      "Improves spray efficiency",
+      "Better chemical absorption"
+    ],
+    "safetyMeasures": "Manufacturer Confirmation Required",
+    "storageInstructions": "Manufacturer Confirmation Required"
+  },
+  {
+    "id": "prod-pyaramet",
+    "name": "PYARAMET",
+    "slug": "pyaramet",
+    "category": "FUNGICIDE",
+    "subcategory": "FUNGICIDE",
+    "images": [
+      "/products/pyaramet.jpeg"
+    ],
+    "overview": "Modern strobilurin fungicide for broad-spectrum disease control.",
+    "description": "Modern strobilurin fungicide for broad-spectrum disease control.",
+    "composition": "Metiram 55% + Pyraclostrobin 5% WG",
+    "key_benefits": [
+      "Preventive and curative action",
+      "Excellent rainfastness",
+      "Long residual protection",
+      "Greening effect on crops"
+    ],
+    "usage_dosage": "600–800 gm per acre",
+    "target_crops": [
+      "Potato",
+      "Tomato",
+      "Grapes",
+      "Chilli",
+      "Onion"
+    ],
+    "target_diseases": [
+      "Early blight",
+      "Late blight",
+      "Downy mildew",
+      "Leaf spot",
+      "Alternaria"
+    ],
+    "application_method": "Manufacturer Confirmation Required",
+    "pack_sizes": [
+      "100 gm",
+      "250 gm",
+      "500 gm",
+      "1 kg"
+    ],
+    "safety_precautions": "Manufacturer Confirmation Required",
+    "storage_instructions": "Manufacturer Confirmation Required",
+    "faqs": [],
+    "related_products": [],
+    "featured": false,
+    "stock": 0,
+    "technicalName": "Pyraclostrobin 20% WG",
+    "formulation": "WG",
+    "activeIngredient": "Pyraclostrobin",
+    "uses": "Leaf spot, rust and blight management.",
+    "benefits": [
+      "Long residual action",
+      "Improves crop health"
+    ],
+    "suitableCrops": [
+      "Chilli",
+      "Grapes",
+      "Vegetables"
+    ],
+    "applicationMethod": "Foliar Spray",
+    "dose": "80–120 gm per acre",
+    "packSizes": [
+      "100 gm",
+      "250 gm",
+      "500 gm"
+    ],
+    "seoTitle": "PYRAMET Fungicide",
+    "seoDescription": "Pyraclostrobin fungicide for broad-spectrum disease protection.",
+    "scientificProfile": "Scientific profile for PYRAMET. Active ingredients and formulation designed for maximum efficacy.",
+    "agronomicBenefits": [
+      "Long residual action",
+      "Improves crop health"
+    ],
+    "safetyMeasures": "Manufacturer Confirmation Required",
+    "storageInstructions": "Manufacturer Confirmation Required"
+  },
+  {
+    "id": "prod-picoxy-zole",
+    "name": "PICOXY ZOLE",
+    "slug": "picoxy-zole",
+    "category": "FUNGICIDE",
+    "subcategory": "SYSTEMIC FUNGICIDE",
+    "images": [
+      "/products/picoxy zole.jpeg"
+    ],
+    "overview": "Combination fungicide for preventive and curative disease control.",
+    "description": "PICOXY ZOLE is an advanced fungicide for control of difficult fungal diseases. With its powerful formulation, PICOXY ZOLE provides excellent control of diseases like powdery mildew, rust, and other fungal pathogens. It offers both protective and curative properties, making it effective in preventing new infections and treating existing ones. PICOXY ZOLE is suitable for crops like grapes, fruits, vegetables, and ornamental plants where fungal disease pressure can be high. Its unique mode of action ensures long-lasting protection and helps maintain crop health.",
+    "composition": "Picoxystrobin 6.78% + Tricyclazole 20.33% SC",
+    "key_benefits": [
+      "Excellent rice blast control",
+      "Long duration protection",
+      "Better grain filling",
+      "Higher yield potential",
+      "Improves crop greenness"
+    ],
+    "usage_dosage": "300–400 ml per acre",
+    "target_crops": [
+      "Paddy"
+    ],
+    "target_diseases": [
+      "Leaf Blast",
+      "Neck Blast",
+      "Node Blast",
+      "Panicle Blast"
+    ],
+    "application_method": "Manufacturer Confirmation Required",
+    "pack_sizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml",
+      "1 Ltr"
+    ],
+    "safety_precautions": "Manufacturer Confirmation Required",
+    "storage_instructions": "Manufacturer Confirmation Required",
+    "faqs": [
+      {
+        "question": "What makes PICOXY ZOLE special?",
+        "answer": "PICOXY ZOLE is an advanced fungicide with powerful control of difficult fungal diseases."
+      },
+      {
+        "question": "Which crops is PICOXY ZOLE for?",
+        "answer": "PICOXY ZOLE is used on grapes, fruits, vegetables, and ornamental plants."
+      },
+      {
+        "question": "Does PICOXY ZOLE have curative action?",
+        "answer": "Yes, PICOXY ZOLE has both protective and curative properties."
+      }
+    ],
+    "related_products": [],
+    "featured": false,
+    "stock": 0,
+    "technicalName": "Picoxystrobin 7% + Propiconazole 12% SC",
+    "formulation": "SC",
+    "activeIngredient": "Picoxystrobin, Propiconazole",
+    "uses": "Rust, blast and leaf spot management.",
+    "benefits": [
+      "Advanced fungicide",
+      "Controls difficult fungal diseases",
+      "Protective and curative action",
+      "Long-lasting protection",
+      "Suitable for grapes and fruits",
+      "Maintains crop health"
+    ],
+    "suitableCrops": [
+      "Grapes",
+      "Fruits",
+      "Vegetables",
+      "Ornamental Plants"
+    ],
+    "applicationMethod": "Foliar Spray",
+    "dose": "300–400 ml per acre",
+    "packSizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml"
+    ],
+    "seoTitle": "PICOXY ZOLE - FUNGICIDE | Chitra Crop Science",
+    "seoDescription": "PICOXY ZOLE is an advanced fungicide for control of difficult fungal diseases. With its powerful formulation, PICOXY ZOLE provides excellent control o",
+    "scientificProfile": "Scientific profile for PICOXY ZOLE. Active ingredients and formulation designed for maximum efficacy.",
+    "agronomicBenefits": [
+      "Broad-spectrum protection",
+      "Dual action formula"
+    ],
+    "safetyMeasures": "Manufacturer Confirmation Required",
+    "storageInstructions": "Manufacturer Confirmation Required",
+    "targetCrops": [
+      "Grapes",
+      "Fruits",
+      "Vegetables",
+      "Ornamental Plants"
+    ],
+    "targetDiseases": [
+      "Powdery Mildew",
+      "Rust",
+      "Fungal Diseases"
+    ]
+  },
+  {
+    "id": "prod-tebzole-super",
+    "name": "TEBZOLE SUPER",
+    "slug": "tebzole-super",
+    "category": "FUNGICIDE",
+    "subcategory": "SYSTEMIC FUNGICIDE",
+    "images": [
+      "/products/tebzole super.jpeg"
+    ],
+    "overview": "Systemic fungicide for fungal disease management.",
+    "description": "TEBZOLE SUPER is a premium fungicide with broad-spectrum activity against a wide range of fungal pathogens. Its advanced formulation provides excellent protection and control of diseases like powdery mildew, rust, blight, and various leaf spots. TEBZOLE SUPER is known for its systemic action, which allows it to move through the plant and provide internal protection. It is widely used in crops like fruits, vegetables, cereals, pulses, and commercial crops. TEBZOLE SUPER is trusted by farmers for its consistent performance and reliable disease control.",
+    "composition": "Tebuconazole 38.39% SC",
+    "key_benefits": [
+      "Broad-spectrum disease control",
+      "Strong systemic movement",
+      "Long duration protection",
+      "Improves crop health"
+    ],
+    "usage_dosage": "200–300 ml per acre",
+    "target_crops": [
+      "Chilli",
+      "Groundnut",
+      "Soybean",
+      "Paddy",
+      "Vegetables"
+    ],
+    "target_diseases": [
+      "Leaf Spot",
+      "Rust",
+      "Powdery Mildew",
+      "Anthracnose",
+      "Blight"
+    ],
+    "application_method": "Manufacturer Confirmation Required",
+    "pack_sizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml",
+      "1 Ltr"
+    ],
+    "safety_precautions": "Manufacturer Confirmation Required",
+    "storage_instructions": "Manufacturer Confirmation Required",
+    "faqs": [
+      {
+        "question": "What diseases does TEBZOLE SUPER control?",
+        "answer": "TEBZOLE SUPER controls powdery mildew, rust, blight, leaf spots, and other fungal diseases."
+      },
+      {
+        "question": "Is TEBZOLE SUPER systemic?",
+        "answer": "Yes, TEBZOLE SUPER has systemic action and moves through plant tissue."
+      },
+      {
+        "question": "Which crops use TEBZOLE SUPER?",
+        "answer": "Fruits, vegetables, cereals, pulses, and cotton use TEBZOLE SUPER."
+      }
+    ],
+    "related_products": [],
+    "featured": false,
+    "stock": 0,
+    "technicalName": "Tebuconazole 25.9% EC",
+    "formulation": "EC",
+    "activeIngredient": "Tebuconazole",
+    "uses": "Rust, powdery mildew and leaf spot control.",
+    "benefits": [
+      "Premium broad-spectrum fungicide",
+      "Advanced formulation",
+      "Excellent disease protection",
+      "Systemic action",
+      "Controls powdery mildew, rust, blight",
+      "Suitable for many crops"
+    ],
+    "suitableCrops": [
+      "Fruits",
+      "Vegetables",
+      "Cereals",
+      "Pulses",
+      "Cotton"
+    ],
+    "applicationMethod": "Foliar Spray",
+    "dose": "250–300 ml per acre",
+    "packSizes": [
+      "100 ml",
+      "250 ml",
+      "500 ml"
+    ],
+    "seoTitle": "TEBZOLE SUPER - FUNGICIDE | Chitra Crop Science",
+    "seoDescription": "TEBZOLE SUPER is a premium fungicide with broad-spectrum activity against a wide range of fungal pathogens. Its advanced formulation provides excellen",
+    "scientificProfile": "Scientific profile for TEBZOLE SUPER. Active ingredients and formulation designed for maximum efficacy.",
+    "agronomicBenefits": [
+      "Strong systemic movement",
+      "Long-duration protection"
+    ],
+    "safetyMeasures": "Manufacturer Confirmation Required",
+    "storageInstructions": "Manufacturer Confirmation Required",
+    "targetCrops": [
+      "Fruits",
+      "Vegetables",
+      "Cereals",
+      "Pulses",
+      "Cotton"
+    ],
+    "targetDiseases": [
+      "Powdery Mildew",
+      "Rust",
+      "Blight",
+      "Leaf Spot",
+      "Fungal Diseases"
     ]
   }
 ]

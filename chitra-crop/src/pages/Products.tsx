@@ -1,12 +1,11 @@
 
 import { useMemo, useState, useEffect } from "react";
-import { Link, useSearchParams, useNavigate, useParams } from "react-router-dom";
+import { Link, useSearchParams, useParams } from "react-router-dom";
 import { Search, MessageSquare, ArrowRight, Sparkles } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
 import { resolveAsset } from "@/lib/assetMap";
-import staticProductCatalog from "@/data/product-catalog.json";
-import { COMPANY_CONTACT } from "@/lib/constants";
+import { getPublicProducts, Product } from "@/lib/adminDataStore";
 import { motion } from "framer-motion";
 import { SeoSchema } from "@/components/SeoSchema";
 
@@ -20,11 +19,66 @@ const CATEGORIES = [
     "FERTILIZER"
 ];
 
+const scoreProductMatch = (product: Product, rawQuery: string): number => {
+    const q = rawQuery.trim().toLowerCase();
+    if (!q) return 1;
+
+    const name = (product.name || "").trim().toLowerCase();
+    const category = (product.category || "").trim().toLowerCase();
+    const overview = (product.overview || "").toLowerCase();
+    const description = (product.description || "").toLowerCase();
+    const technical = (product.technicalName || product.technical_name || "").toLowerCase();
+    const composition = (product.composition || "").toLowerCase();
+    const activeIngredient = (product.activeIngredient || product.active_ingredient || "").toLowerCase();
+    const crops = [
+        ...(product.suitableCrops || []),
+        ...(product.suitable_crops || []),
+        ...(product.target_crops || []),
+        ...(product.targetCrops || []),
+    ].join(" ").toLowerCase();
+    const pests = [
+        ...(product.targetPests || []),
+        ...(product.target_pests || []),
+        ...(product.targetDiseases || []),
+        ...(product.targetWeeds || []),
+    ].join(" ").toLowerCase();
+
+    // 1. Exact product name match comes first
+    if (name === q) return 1000;
+    // 2. Product name starts with query
+    if (name.startsWith(q)) return 800;
+    // 3. Product name contains exact query substring
+    if (name.includes(q)) return 600;
+
+    const tokens = q.split(/\s+/).filter(Boolean);
+
+    // 4. All query tokens appear in product name
+    if (tokens.length > 1 && tokens.every((t) => name.includes(t))) {
+        return 450;
+    }
+
+    // 5. Category exact or partial match
+    if (category === q) return 350;
+    if (category.includes(q)) return 300;
+
+    // 6. Description / overview / technical match for full query
+    if (overview.includes(q) || description.includes(q) || technical.includes(q) || composition.includes(q) || activeIngredient.includes(q)) {
+        return 200;
+    }
+
+    // 7. All query tokens match across name, category, description, overview, technical, crops, pests
+    const combinedText = `${name} ${category} ${overview} ${description} ${technical} ${composition} ${activeIngredient} ${crops} ${pests}`;
+    if (tokens.every((t) => combinedText.includes(t))) {
+        return 100;
+    }
+
+    return 0;
+};
+
 const Products = () => {
-    const products = staticProductCatalog;
+    const [products, setProducts] = useState<Product[]>(() => getPublicProducts());
     const siteUrl = "https://chitracropscience.in";
     const [searchParams, setSearchParams] = useSearchParams();
-    const navigate = useNavigate();
     const { categoryOrSlug } = useParams();
     const searchQuery = searchParams.get("search") || "";
     const categoryFromQuery = searchParams.get("category");
@@ -45,6 +99,17 @@ const Products = () => {
     const [selectedCategory, setSelectedCategory] = useState(getInitialCategory());
     const [selectedSort, setSelectedSort] = useState(sortQuery);
 
+    // Listen for product updates from Admin Panel
+    useEffect(() => {
+        const refreshProducts = () => setProducts(getPublicProducts());
+        window.addEventListener("products_updated", refreshProducts);
+        window.addEventListener("storage", refreshProducts);
+        return () => {
+            window.removeEventListener("products_updated", refreshProducts);
+            window.removeEventListener("storage", refreshProducts);
+        };
+    }, []);
+
     // Sync URL params to state
     useEffect(() => {
         setSearch(searchParams.get("search") || "");
@@ -56,29 +121,43 @@ const Products = () => {
                 setSelectedCategory(normalizedParam);
             }
         } else if (categoryFromQuery) {
-            setSelectedCategory(categoryFromQuery);
+            const matchedCat = CATEGORIES.find((c) => c.toUpperCase() === categoryFromQuery.toUpperCase());
+            setSelectedCategory(matchedCat || categoryFromQuery);
+        } else {
+            setSelectedCategory("All Products");
         }
-    }, [searchParams, categoryOrSlug]);
+    }, [searchParams, categoryOrSlug, categoryFromQuery]);
 
     const filteredAndSorted = useMemo(() => {
         let result = [...products];
 
-        // Filter by category
+        // Filter by category (case-insensitive)
         if (selectedCategory !== "All Products") {
-            result = result.filter(p => p.category === selectedCategory);
+            const targetCat = selectedCategory.trim().toUpperCase();
+            result = result.filter((p) => (p.category || "").trim().toUpperCase() === targetCat);
         }
 
-        // Filter by search
-        const s = search.trim().toLowerCase();
+        // Filter and score by search
+        const s = search.trim();
         if (s) {
-            result = result.filter((p) =>
-                p.name.toLowerCase().includes(s) ||
-                (p.overview ?? "").toLowerCase().includes(s) ||
-                (p.category ?? "").toLowerCase().includes(s)
-            );
+            const scored = result
+                .map((p) => ({ product: p, score: scoreProductMatch(p, s) }))
+                .filter((item) => item.score > 0);
+
+            scored.sort((a, b) => {
+                if (b.score !== a.score) return b.score - a.score;
+                if (selectedSort === "name-asc") {
+                    return a.product.name.trim().localeCompare(b.product.name.trim(), undefined, { sensitivity: "base", numeric: true });
+                } else if (selectedSort === "name-desc") {
+                    return b.product.name.trim().localeCompare(a.product.name.trim(), undefined, { sensitivity: "base", numeric: true });
+                }
+                return 0;
+            });
+
+            return scored.map((item) => item.product);
         }
 
-        // Sort
+        // Sort when no search query is active
         if (selectedSort === "name-asc") {
             result.sort((a, b) => a.name.trim().localeCompare(b.name.trim(), undefined, { sensitivity: "base", numeric: true }));
         } else if (selectedSort === "name-desc") {
@@ -162,9 +241,14 @@ const Products = () => {
                 >
                     {/* Category Pills */}
                     <div className="flex flex-wrap justify-center gap-3 mb-8">
-                        {CATEGORIES.map((cat, i) => {
-                            const isSelected = selectedCategory === cat;
-                            const linkPath = cat === "All Products" ? "/products" : `/products/${cat.toLowerCase()}`;
+                        {CATEGORIES.map((cat) => {
+                            const isSelected = selectedCategory.toUpperCase() === cat.toUpperCase();
+                            const basePath = cat === "All Products" ? "/products" : `/products/${cat.toLowerCase()}`;
+                            const preserved = new URLSearchParams();
+                            if (search.trim()) preserved.set("search", search.trim());
+                            if (selectedSort !== "name-asc") preserved.set("sort", selectedSort);
+                            const qs = preserved.toString();
+                            const linkPath = qs ? `${basePath}?${qs}` : basePath;
                             return (
                                 <Link
                                     key={cat}

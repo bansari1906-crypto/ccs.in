@@ -1,4 +1,5 @@
 import djangoApi from "@/lib/djangoApi";
+import { addLead } from "@/lib/adminDataStore";
 
 export type InquirySource =
   | "get_latest_price"
@@ -18,6 +19,23 @@ export interface LeadPayload {
 }
 
 export async function captureLead(payload: LeadPayload): Promise<void> {
+  // Persist locally so enquiries always appear in the Admin Leads panel
+  try {
+    addLead({
+      customer_name: payload.name || "Anonymous",
+      phone: payload.phone || "",
+      email: payload.email || null,
+      city: null,
+      state: null,
+      product: payload.product_name || payload.inquiry_type || null,
+      message: payload.message || null,
+      notes: `Source: ${payload.inquiry_source}`,
+      status: "new",
+    });
+  } catch {
+    // Ignore local storage errors
+  }
+
   try {
     await djangoApi.post("/leads/", {
       name: payload.name || "Anonymous",

@@ -37,7 +37,7 @@ const Footer = () => {
                 </Link>
               </li>
               <li>
-                <Link to="/products" className="flex items-center gap-2 hover:text-emerald-400 transition-colors">
+                <Link to="/blog" className="flex items-center gap-2 hover:text-emerald-400 transition-colors">
                   <span className="text-emerald-500">→</span>
                   Farming Resources & Blog
                 </Link>
