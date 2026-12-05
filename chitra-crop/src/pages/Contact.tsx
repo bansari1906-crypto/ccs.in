@@ -81,7 +81,7 @@ const Contact = () => {
     canonical.setAttribute("href", "https://chitracropscience.in/contact");
   }, []);
 
-  const contactSchema = {
+  const contactPageSchema = {
     "@context": "https://schema.org",
     "@type": "ContactPage",
     name: "Contact Chitra Crop Science",
@@ -104,7 +104,7 @@ const Contact = () => {
 
   return (
     <section className="container py-12 md:py-16 lg:py-20">
-      <SeoSchema type="ContactPage" data={contactSchema} />
+      <SeoSchema type="ContactPage" data={contactPageSchema} />
       {/* Header */}
       <div className="mb-12">
         <p className="text-sm font-medium uppercase tracking-wider text-primary">Get in touch</p>

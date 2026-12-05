@@ -318,7 +318,7 @@ When organic carbon drops, soil loses its sponge-like ability to hold moisture. 
       }
     : null;
 
-  const videoSchema = postVideo
+  const videoSchema = post && postVideo
     ? {
         "@context": "https://schema.org",
         "@type": "VideoObject",

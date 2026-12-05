@@ -1,6 +1,6 @@
 import { useEffect, useMemo, useState } from "react";
 import { Link } from "react-router-dom";
-import { Search, Edit, Trash2, Plus, Upload, ExternalLink, Video, BookOpen, Image as ImageIcon } from "lucide-react";
+import { Search, Edit, Trash2, Plus, Upload, ExternalLink, Video, BookOpen, Image as ImageIcon, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Card } from "@/components/ui/card";
 import { Input } from "@/components/ui/input";

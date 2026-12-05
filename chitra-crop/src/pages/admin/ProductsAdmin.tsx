@@ -876,7 +876,7 @@ export default function ProductsAdmin() {
       </Sheet>
 
       {/* Delete Confirmation Dialog */}
-      <AlertDialog open={!!productToDelete} onOpenChange={(open) => !open && setProductToDelete(null)}>
+      <AlertDialog open={!!productToDelete} onOpenChange={(open: boolean) => !open && setProductToDelete(null)}>
         <AlertDialogContent>
           <AlertDialogHeader>
             <AlertDialogTitle>Delete Product</AlertDialogTitle>
@@ -894,7 +894,7 @@ export default function ProductsAdmin() {
       </AlertDialog>
 
       {/* Excel / CSV Import Summary Dialog */}
-      <Dialog open={!!importSummary} onOpenChange={(open) => !open && setImportSummary(null)}>
+      <Dialog open={!!importSummary} onOpenChange={(open: boolean) => !open && setImportSummary(null)}>
         <DialogContent className="max-w-lg">
           <DialogHeader>
             <DialogTitle className="flex items-center gap-2">

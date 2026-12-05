@@ -25,6 +25,7 @@ export interface BlogPost {
   status: string;
   is_published?: boolean;
   tags?: string;
+  faqs?: { question: string; answer: string }[];
   meta_title?: string;
   meta_description?: string;
   published_at: string | null;
@@ -176,7 +177,7 @@ export function useProducts() {
   });
 
   return {
-    data: query.data ?? [],
+    data: (query.data ?? []) as UiProduct[],
     isLoading: query.isLoading,
     error: query.error,
   };
@@ -293,11 +294,14 @@ export function useBlogPosts() {
       // 4. Normalize images, categories, and dates
       return publishedPosts.map((post) => {
         const image = post.featured_image || post.cover_image || post.featured_image_url || null;
+        const isPub = post.is_published !== undefined ? Boolean(post.is_published) : post.status !== "draft";
         return {
           ...post,
           summary: post.excerpt || post.content?.substring(0, 180) || null,
           excerpt: post.excerpt || post.content?.substring(0, 180) || "",
           category: post.category || (post.video_url ? "review" : "guide"),
+          status: post.status || (isPub ? "published" : "draft"),
+          published_at: post.published_at || post.created_at || null,
           featured_image: image,
           featured_image_url: post.featured_image_url || image,
           cover_image: post.cover_image || image,
@@ -310,7 +314,7 @@ export function useBlogPosts() {
   });
 
   return {
-    data: query.data ?? [],
+    data: (query.data ?? []) as BlogPost[],
     isLoading: query.isLoading,
     isError: query.isError,
     error: query.error,
@@ -339,7 +343,7 @@ export function useGalleryItems() {
       try {
         const response = await djangoApi.get<BackendGalleryItem[]>("/gallery/");
         const data = (response.data as any).results ?? response.data ?? [];
-        return data.map((item) => ({
+        return data.map((item: BackendGalleryItem) => ({
           id: item.id,
           title: item.title?.trim() || `Image ${item.id}`,
           image_url: item.image,
@@ -357,7 +361,7 @@ export function useGalleryItems() {
   });
 
   return {
-    data: query.data ?? [],
+    data: (query.data ?? []) as GalleryItem[],
     isLoading: query.isLoading,
     error: query.error,
   };
@@ -371,7 +375,7 @@ export function useTestimonials() {
         const response = await djangoApi.get<BackendTestimonial[]>("/testimonials/");
         const data = (response.data as any).results ?? response.data ?? [];
         const now = new Date().toISOString();
-        return data.map((item) => ({
+        return data.map((item: BackendTestimonial) => ({
           id: item.id,
           author: item.author,
           role: null,
@@ -400,7 +404,7 @@ export function useTestimonials() {
   });
 
   return {
-    data: query.data ?? [],
+    data: (query.data ?? []) as Testimonial[],
     isLoading: query.isLoading,
     error: query.error,
   };

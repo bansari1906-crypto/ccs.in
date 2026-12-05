@@ -6,6 +6,7 @@ interface SchemaProps {
     | "Product"
     | "FAQPage"
     | "AboutPage"
+    | "ContactPage"
     | "WebSite"
     | "WebPage"
     | "CollectionPage"

@@ -359,7 +359,7 @@ const Blog = () => {
 
         {/* Video Modal Player */}
         {activeVideo && (
-          <Dialog open={Boolean(activeVideo)} onOpenChange={(open) => !open && setActiveVideo(null)}>
+          <Dialog open={Boolean(activeVideo)} onOpenChange={(open: boolean) => !open && setActiveVideo(null)}>
             <DialogContent className="max-w-2xl p-4 bg-slate-950 border border-slate-800 text-white rounded-3xl shadow-2xl">
               <div className="mb-3">
                 <h4 className="text-lg font-serif font-bold text-white line-clamp-1">{activeVideo.title}</h4>

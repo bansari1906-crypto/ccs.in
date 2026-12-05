@@ -28,7 +28,7 @@ import { SeoSchema } from "@/components/SeoSchema";
 
 
 // Section Wrapper for animations
-const Section = ({ children, className = "" }) => {
+const Section = ({ children, className = "" }: { children: React.ReactNode; className?: string }) => {
   const controls = useAnimation();
   const ref = useRef<HTMLDivElement>(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });

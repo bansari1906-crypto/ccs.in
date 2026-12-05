@@ -14,8 +14,14 @@ const CROPS = ["Cotton", "Paddy", "Wheat", "Chilli", "Tomato", "Grapes", "Vegeta
 const PESTS = ["Sucking Pest", "Larva", "Stem Borer", "White Fly", "Aphid", "Thrips", "Mealybug"];
 const DISEASES = ["Powdery Mildew", "Downy Mildew", "Blight", "Leaf Spot", "Fungal Disease", "Root Rot"];
 
+interface ChatMessage {
+  role: string;
+  content: string;
+  products?: any[];
+}
+
 const SmartAgriAssistant = () => {
-  const [messages, setMessages] = useState([
+  const [messages, setMessages] = useState<ChatMessage[]>([
     {
       role: "assistant",
       content: "Hello! I am your Smart Agri AI Assistant from Chitra Crop Science. Ask me anything about crop protection, pests, diseases, or products!"
@@ -24,10 +30,10 @@ const SmartAgriAssistant = () => {
   const [input, setInput] = useState("");
   const [isTyping, setIsTyping] = useState(false);
 
-  const sendMessage = useCallback((text, filters) => {
+  const sendMessage = useCallback((text: string, filters?: Record<string, string>) => {
     if (!text.trim()) return;
 
-    const userMessage = { role: "user", content: text };
+    const userMessage: ChatMessage = { role: "user", content: text };
     setMessages((prev) => [...prev, userMessage]);
     setInput("");
     setIsTyping(true);
@@ -36,7 +42,7 @@ const SmartAgriAssistant = () => {
       const result = searchAndRecommendProducts(text, filters);
       const { products: recommended, explanation } = result;
       
-      const assistantMessage = {
+      const assistantMessage: ChatMessage = {
         role: "assistant",
         content: explanation,
         products: recommended
@@ -47,7 +53,7 @@ const SmartAgriAssistant = () => {
     }, 700);
   }, []);
 
-  const handleQuickSelect = (type, value) => {
+  const handleQuickSelect = (type: string, value: string) => {
     let message = "";
     let filters = {};
     if (type === "crop") {

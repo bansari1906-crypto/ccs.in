@@ -518,7 +518,7 @@ const Home = () => {
 
         {/* Video Reel Dialog */}
         {activeVideo && (
-          <Dialog open={Boolean(activeVideo)} onOpenChange={(open) => !open && setActiveVideo(null)}>
+          <Dialog open={Boolean(activeVideo)} onOpenChange={(open: boolean) => !open && setActiveVideo(null)}>
             <DialogContent className="max-w-md sm:max-w-lg p-4 bg-slate-950 border border-slate-800 text-white rounded-3xl shadow-2xl">
               <div className="mb-2">
                 <h4 className="text-base font-serif font-bold text-white line-clamp-1">{activeVideo.title}</h4>

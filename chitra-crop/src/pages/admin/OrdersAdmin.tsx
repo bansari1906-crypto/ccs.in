@@ -6,18 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { toast } from "sonner";
-import { getOrders, saveOrders } from "@/lib/adminDataStore";
-
-type Order = {
-  id: number;
-  user_name?: string;
-  product_name?: string;
-  quantity: number;
-  status: string;
-  tracking_number?: string;
-  shipping_notes?: string;
-  created_at?: string;
-};
+import { getOrders, saveOrders, Order } from "@/lib/adminDataStore";
 
 const statusOptions = ["Pending", "Approved", "Shipped", "Delivered"];
 

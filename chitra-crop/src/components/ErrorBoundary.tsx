@@ -33,7 +33,7 @@ class ErrorBoundary extends React.Component<Props, State> {
 
   public componentDidCatch(error: Error, errorInfo: ErrorInfo) {
     // Log error to console in development
-    if (process.env.NODE_ENV === 'development') {
+    if (import.meta.env.DEV) {
       console.error('ErrorBoundary caught an error:', error, errorInfo);
     }
 
@@ -74,7 +74,7 @@ class ErrorBoundary extends React.Component<Props, State> {
               {this.state.error.message || 'An unexpected error occurred. Please try again.'}
             </p>
 
-            {process.env.NODE_ENV === 'development' && (
+            {import.meta.env.DEV && (
               <details className="mb-4 p-3 bg-muted rounded text-xs">
                 <summary className="cursor-pointer font-semibold mb-2">Error Details</summary>
                 <pre className="overflow-auto max-h-32 text-muted-foreground">
