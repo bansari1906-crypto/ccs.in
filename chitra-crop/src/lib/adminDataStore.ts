@@ -110,6 +110,7 @@ export interface BlogPost {
   meta_title?: string;
   meta_description?: string;
   tags?: string;
+  faqs?: { question: string; answer: string }[];
   is_published: boolean;
   status?: string;
   created_at: string;
@@ -138,6 +139,7 @@ export const DEFAULT_BLOG_POSTS: BlogPost[] = staticBlogs.map((b, index) => {
     category: b.category || (b.video_url ? "review" : "guide"),
     rating: b.rating ?? 5,
     tags: b.tags || "",
+    faqs: (b as any).faqs || [],
     meta_title: b.meta_title || b.title,
     meta_description: b.meta_description || b.excerpt || "",
     is_published: isPub,
@@ -505,6 +507,7 @@ export const getBlogPosts = (): BlogPost[] => {
         product_name: p.product_name || null,
         rating: p.rating ?? 5,
         tags: p.tags || "",
+        faqs: Array.isArray(p.faqs) && p.faqs.length > 0 ? p.faqs : ((defaultMatch as any)?.faqs || []),
         meta_title: p.meta_title || p.title || "",
         meta_description: p.meta_description || p.excerpt || "",
         is_published: isPub,

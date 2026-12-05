@@ -7,7 +7,7 @@ import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/com
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { Link } from "react-router-dom";
-import { searchAndRecommendProducts } from "@/lib/aiAssistant";
+import { searchAndRecommendProducts } from "@/services/aiAssistant";
 import { resolveAsset } from "@/lib/assetMap";
 
 const CROPS = ["Cotton", "Paddy", "Wheat", "Chilli", "Tomato", "Grapes", "Vegetables", "Fruits"];

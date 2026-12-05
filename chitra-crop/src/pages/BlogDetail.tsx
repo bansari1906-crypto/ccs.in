@@ -97,9 +97,35 @@ function renderFormattedContent(content: string) {
 }
 
 function formatInline(text: string): React.ReactNode {
-  // Simple bold and italic replacement
-  const parts = text.split(/(\*\*[^*]+\*\*|\*[^*]+\*)/g);
+  // Parse markdown links [label](url), **bold**, and *italic*
+  const parts = text.split(/(\[[^\]]+\]\([^)]+\)|\*\*[^*]+\*\*|\*[^*]+\*)/g);
   return parts.map((part, i) => {
+    const linkMatch = part.match(/^\[([^\]]+)\]\(([^)]+)\)$/);
+    if (linkMatch) {
+      const [, label, href] = linkMatch;
+      if (href.startsWith("/")) {
+        return (
+          <Link
+            key={i}
+            to={href}
+            className="font-semibold text-emerald-700 underline underline-offset-2 hover:text-emerald-900"
+          >
+            {label}
+          </Link>
+        );
+      }
+      return (
+        <a
+          key={i}
+          href={href}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="font-semibold text-emerald-700 underline underline-offset-2 hover:text-emerald-900"
+        >
+          {label}
+        </a>
+      );
+    }
     if (part.startsWith("**") && part.endsWith("**")) {
       return <strong key={i} className="font-bold text-slate-900">{part.slice(2, -2)}</strong>;
     }
@@ -340,6 +366,23 @@ When organic carbon drops, soil loses its sponge-like ability to hold moisture. 
       }
     : null;
 
+  const faqItems: { question: string; answer: string }[] = Array.isArray((post as any)?.faqs) ? (post as any).faqs : [];
+  const faqSchema =
+    faqItems.length > 0
+      ? {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          mainEntity: faqItems.map((f) => ({
+            "@type": "Question",
+            name: f.question,
+            acceptedAnswer: {
+              "@type": "Answer",
+              text: f.answer,
+            },
+          })),
+        }
+      : null;
+
   if (isLoading) {
     return (
       <div className="container py-24 text-center text-slate-500">
@@ -524,6 +567,29 @@ When organic carbon drops, soil loses its sponge-like ability to hold moisture. 
         <div className="prose prose-slate lg:prose-lg max-w-none text-slate-700 leading-relaxed mb-10">
           {renderFormattedContent(postContent)}
         </div>
+
+        {/* Article FAQs (AEO / GEO) */}
+        {faqItems.length > 0 && (
+          <div className="my-10 rounded-3xl border border-emerald-100 bg-emerald-50/40 p-6 sm:p-8">
+            <SeoSchema type="FAQPage" data={faqSchema!} />
+            <h3 className="font-serif text-2xl font-bold text-slate-900 mb-4">
+              Frequently Asked Questions
+            </h3>
+            <div className="space-y-3">
+              {faqItems.map((faq, idx) => (
+                <details
+                  key={idx}
+                  className="rounded-2xl border border-emerald-100 bg-white p-4 shadow-sm"
+                >
+                  <summary className="cursor-pointer list-none font-semibold text-slate-900">
+                    {faq.question}
+                  </summary>
+                  <p className="mt-2.5 text-sm leading-relaxed text-slate-600">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        )}
 
         {/* Article Tags Section */}
         {tagsList.length > 0 && (

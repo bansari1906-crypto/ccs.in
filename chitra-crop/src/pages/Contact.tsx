@@ -1,4 +1,4 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Mail, MapPin, Phone, Send, ExternalLink } from "lucide-react";
 import { z } from "zod";
 import { captureLead } from "@/hooks/useLeadCapture";
@@ -8,6 +8,7 @@ import { Label } from "@/components/ui/label";
 import { Textarea } from "@/components/ui/textarea";
 import { toast } from "sonner";
 import { useSettings } from "@/hooks/usePublicData";
+import { SeoSchema } from "@/components/SeoSchema";
 import { 
   COMPANY_LOCATION, 
   COMPANY_CONTACT, 
@@ -59,8 +60,51 @@ const Contact = () => {
   const contactPhone = settings?.phone ?? COMPANY_CONTACT.phoneFormatted;
   const contactEmail = settings?.email ?? COMPANY_CONTACT.email;
 
+  useEffect(() => {
+    document.title = "Contact Chitra Crop Science | Ahmedabad Headquarters & Agronomy Support";
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement("meta");
+      metaDesc.setAttribute("name", "description");
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute(
+      "content",
+      "Contact Chitra Crop Science at Titanium Square, S G Highway, Thaltej, Ahmedabad (+91 80004 50380) for crop protection guidance, product enquiries, and dealership support."
+    );
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", "https://chitracropscience.in/contact");
+  }, []);
+
+  const contactSchema = {
+    "@context": "https://schema.org",
+    "@type": "ContactPage",
+    name: "Contact Chitra Crop Science",
+    url: "https://chitracropscience.in/contact",
+    mainEntity: {
+      "@type": "LocalBusiness",
+      name: "Chitra Crop Science",
+      telephone: "+91-80004-50380",
+      email: "chitracropscience22@gmail.com",
+      address: {
+        "@type": "PostalAddress",
+        streetAddress: "B/904, Titanium Square, Thaltej Cross Road, S G Highway, Thaltej",
+        addressLocality: "Ahmedabad",
+        addressRegion: "Gujarat",
+        postalCode: "380054",
+        addressCountry: "IN",
+      },
+    },
+  };
+
   return (
     <section className="container py-12 md:py-16 lg:py-20">
+      <SeoSchema type="ContactPage" data={contactSchema} />
       {/* Header */}
       <div className="mb-12">
         <p className="text-sm font-medium uppercase tracking-wider text-primary">Get in touch</p>

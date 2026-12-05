@@ -538,6 +538,120 @@ const Home = () => {
         )}
       </section>
 
+      {/* Featured Product Posters & Promotional Videos */}
+      <section className="py-16 md:py-24 bg-white border-t border-slate-100">
+        <div className="container">
+          <div className="text-center max-w-3xl mx-auto mb-12">
+            <p className="text-sm font-semibold uppercase tracking-wider text-emerald-700">
+              Product Spotlights & Field Guides
+            </p>
+            <h2 className="mt-2 text-3xl md:text-4xl font-serif font-bold text-slate-900">
+              Flagship Crop Protection & Bio-Stimulant Posters
+            </h2>
+            <p className="mt-3 text-slate-600 text-sm md:text-base">
+              Explore visual product guides and short promotional videos for our most trusted formulations across Gujarat and Rajasthan.
+            </p>
+          </div>
+
+          <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+            {[
+              {
+                title: "CCS-303 Biological Defense",
+                subtitle: "Thrips & Mites Control (Honeybee Safe)",
+                poster: "/assets/media/poster-ccs-303-promo.jpg",
+                videoUrl: "/assets/media/promo-ccs-303.mp4",
+                link: "/products/ccs-303",
+              },
+              {
+                title: "CCS-CARB ULTRA",
+                subtitle: "Root Development & Plant Immunity",
+                poster: "/assets/media/poster-ccs-carb-ultra-promo.jpg",
+                videoUrl: "/assets/media/promo-ccs-carb.mp4",
+                link: "/products/ccs-carb-ultra",
+              },
+              {
+                title: "JORAWAR Fungicide",
+                subtitle: "Azoxystrobin 11% + Tebuconazole 18.3% SC",
+                poster: "/assets/media/poster-jorawar-promo.jpg",
+                videoUrl: "/assets/media/promo-jorawar.mp4",
+                link: "/products/jorawar",
+              },
+              {
+                title: "Flower Plus",
+                subtitle: "Amino Acids & Vitamins for Fruit Set",
+                poster: "/assets/media/poster-flower-plus-promo.jpg",
+                videoUrl: "/assets/media/promo-flower-plus.mp4",
+                link: "/products/flower-plus",
+              },
+              {
+                title: "CCS POTASH",
+                subtitle: "Rhodophyte-Derived Bio-Potash",
+                poster: "/assets/media/poster-ccs-potash-promo.jpg",
+                videoUrl: "/assets/media/promo-ccs-potash.mp4",
+                link: "/products/ccs-potash",
+              },
+              {
+                title: "FLO-AVTAR Bio Stimulant",
+                subtitle: "Higher Flowering & Record Yield",
+                poster: "/assets/media/poster-flo-avtar-promo.jpg",
+                link: "/products/flo-avtar",
+              },
+              {
+                title: "Multi Power 55",
+                subtitle: "Vegetative Growth & Stress Relief",
+                poster: "/assets/media/poster-multi-power-55-promo.jpg",
+                videoUrl: "/assets/media/promo-multi-power-55.mp4",
+                link: "/products/multi-power-55",
+              },
+              {
+                title: "Chitra Crop Science Range",
+                subtitle: "Complete Crop Protection & Nutrition",
+                poster: "/assets/media/poster-range-showcase.jpg",
+                videoUrl: "/assets/media/promo-ratan-gold.mp4",
+                link: "/products",
+              },
+            ].map((item) => (
+              <div
+                key={item.title}
+                className="group rounded-3xl border border-slate-200 bg-slate-50 overflow-hidden shadow-sm hover:shadow-xl transition-all duration-300 flex flex-col"
+              >
+                <div className="relative aspect-[9/14] bg-slate-900 overflow-hidden">
+                  <img
+                    src={item.poster}
+                    alt={`${item.title} - ${item.subtitle}`}
+                    className="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105"
+                    loading="lazy"
+                  />
+                  {item.videoUrl && (
+                    <button
+                      type="button"
+                      onClick={() => setActiveVideo({ url: item.videoUrl!, title: item.title, farmer: item.subtitle })}
+                      aria-label={`Play ${item.title} video`}
+                      className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-emerald-600/95 hover:bg-emerald-500 text-white px-3 py-1.5 text-xs font-semibold shadow-lg transition"
+                    >
+                      <Play className="w-3.5 h-3.5 fill-current" />
+                      Watch Video
+                    </button>
+                  )}
+                </div>
+                <div className="p-4 flex items-center justify-between gap-2 bg-white">
+                  <div className="min-w-0">
+                    <h3 className="text-sm font-bold text-slate-900 truncate">{item.title}</h3>
+                    <p className="text-xs text-slate-500 truncate">{item.subtitle}</p>
+                  </div>
+                  <Link
+                    to={item.link}
+                    className="shrink-0 text-xs font-semibold text-emerald-700 hover:text-emerald-900 inline-flex items-center gap-1"
+                  >
+                    View <ArrowRight className="w-3 h-3" />
+                  </Link>
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
 
       {/* SEO Solutions Sections */}
       <section className="py-20 md:py-28 bg-slate-50">

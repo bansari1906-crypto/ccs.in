@@ -128,6 +128,36 @@ const Products = () => {
         }
     }, [searchParams, categoryOrSlug, categoryFromQuery]);
 
+    // Dynamic SEO title, description, and canonical per category
+    useEffect(() => {
+        const isAll = selectedCategory === "All Products";
+        document.title = isAll
+            ? "Crop Protection, Fertilizers & Bio-Stimulants Catalog | Chitra Crop Science"
+            : `${selectedCategory} Products | Chitra Crop Science`;
+        let metaDesc = document.querySelector('meta[name="description"]');
+        if (!metaDesc) {
+            metaDesc = document.createElement("meta");
+            metaDesc.setAttribute("name", "description");
+            document.head.appendChild(metaDesc);
+        }
+        metaDesc.setAttribute(
+            "content",
+            isAll
+                ? "Browse 146+ Chitra Crop Science agricultural products: insecticides, fungicides, herbicides, plant growth regulators (PGRs), and water-soluble fertilizers."
+                : `Explore Chitra Crop Science ${selectedCategory} formulations for Indian agriculture, including dosage, target crops, and pack sizes.`
+        );
+        let canonical = document.querySelector('link[rel="canonical"]');
+        if (!canonical) {
+            canonical = document.createElement("link");
+            canonical.setAttribute("rel", "canonical");
+            document.head.appendChild(canonical);
+        }
+        canonical.setAttribute(
+            "href",
+            isAll ? `${siteUrl}/products` : `${siteUrl}/products/${selectedCategory.toLowerCase()}`
+        );
+    }, [selectedCategory]);
+
     const filteredAndSorted = useMemo(() => {
         let result = [...products];
 

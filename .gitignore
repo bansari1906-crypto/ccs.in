@@ -16,6 +16,7 @@ public_html-ready/
 public_html_BACKUP_*/
 
 # Large files exceeding GitHub 100MB limit
+media-library/
 *.zip
 *.tar
 *.gz

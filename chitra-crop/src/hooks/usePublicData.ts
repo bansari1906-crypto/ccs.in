@@ -1,6 +1,6 @@
 import { useMemo, useEffect } from "react";
 import { useQuery, useQueryClient } from "@tanstack/react-query";
-import djangoApi from "@/lib/djangoApi";
+import djangoApi from "@/services/djangoApi";
 import type { Product as UiProduct } from "@/types/product";
 import staticProductCatalog from "@/data/product-catalog.json";
 import { staticBlogs } from "@/data/blogs";

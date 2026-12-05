@@ -17,6 +17,7 @@ export interface BlogItem {
   tags?: string;
   meta_title?: string;
   meta_description?: string;
+  faqs?: { question: string; answer: string }[];
   is_published?: boolean;
 }
 
@@ -319,5 +320,273 @@ When organic carbon drops, soil loses its sponge-like ability to hold moisture. 
 - **Drip Irrigation / Fertigation:** 1.0 to 2.0 Liters per acre dissolved in water tank. Repeat every 25–30 days during active vegetative and fruit-development phases.
 - **Soil Drenching:** 2.5 ml to 3.0 ml per liter of clean water around the root root-zone canopy.
 - **Broadcasting with Fertilizer:** Mix 1–2 Liters of CCS-CARB ULTRA with well-rotted farmyard manure (FYM) or compost per acre at sowing or first top dressing.`
+  },
+  {
+    id: "guide-ipm-sucking-pests-cotton-pomegranate",
+    title: "Integrated Pest Management (IPM) for Sucking Pests, Thrips & Bollworms in Cotton and Horticulture",
+    slug: "integrated-pest-management-sucking-pests-thrips-cotton-pomegranate",
+    excerpt: "Research-backed IPM guide covering Economic Threshold Levels (ETL), pollinator safety, and mode-of-action rotation for managing aphids, jassids, whiteflies, thrips, and mites.",
+    category: "guide",
+    cover_image: "/assets/media/poster-ccs-303-promo.jpg",
+    video_url: "/assets/media/promo-ccs-303.mp4",
+    author: "Chitra Agronomy Research Desk",
+    published_at: "2026-11-20T09:00:00.000Z",
+    product_name: "CCS-303, CRETA SUPER & AAKRAMAN",
+    crop: "Cotton, Pomegranate, Chilli & Vegetables",
+    location: "Gujarat & Rajasthan Agro-Climatic Zones",
+    tags: "Insecticides, IPM, Sucking Pests, Thrips, Cotton Pest Management, Pollinator Safety, IRAC Rotation",
+    meta_title: "IPM Guide for Sucking Pests, Thrips & Mites in Cotton & Pomegranate | Chitra Crop Science",
+    meta_description: "Learn ICAR-aligned Integrated Pest Management strategies, Economic Threshold Levels (ETL), and mode-of-action rotation for thrips, mites, aphids, and bollworms.",
+    is_published: true,
+    faqs: [
+      {
+        question: "When should farmers spray insecticides for sucking pests in cotton and chilli?",
+        answer: "According to ICAR Integrated Pest Management (IPM) guidelines, sprays should be triggered when pest populations reach Economic Threshold Levels (ETL)—such as 2 aphids/leaf, 2 jassids/leaf, or 5–10 whiteflies/leaf—rather than spraying on a fixed calendar."
+      },
+      {
+        question: "How can farmers protect honeybees while controlling thrips and mites during flowering?",
+        answer: "Use pollinator-safe biological formulations like CCS-303 during active flowering and spray early in the morning or late in the evening when bee foraging is minimal."
+      },
+      {
+        question: "Why is rotating insecticide modes of action important?",
+        answer: "Repeating the same chemical group (IRAC mode of action) across consecutive sprays accelerates insect resistance. Rotating biological options with targeted systemic or contact insecticides preserves long-term field efficacy."
+      }
+    ],
+    content: `## Why Integrated Pest Management (IPM) Protects Yield and Margins
+
+Across Gujarat, Rajasthan, and Maharashtra, sucking pests—including **thrips (*Scirtothrips dorsalis*), jassids (*Amrasca biguttula*), aphids (*Aphis gossypii*), whiteflies (*Bemisia tabaci*), and red spider mites**—cause both direct sap loss and secondary viral transmission (such as Cotton Leaf Curl Virus and Chilli Leaf Curl).
+
+According to **ICAR–National Centre for Integrated Pest Management (NCIPM)** principles, sustainable control relies on scouting, Economic Threshold Levels (ETL), conserving natural predators (ladybird beetles, chrysoperla), and rotating modes of action (IRAC guidelines).
+
+---
+
+### Step 1: Scout Early & Spray at Economic Threshold Levels (ETL)
+- **Jassids & Aphids:** Inspect 20 random plants per acre; intervene when leaf-curling symptoms or 2+ nymphs per leaf appear.
+- **Thrips & Mites:** Check tender growing tips and underside of young leaves using a 10x hand lens, especially during dry, warm spells.
+- **Pollinator Window:** During flowering in pomegranate, cucurbits, and mustard, avoid broad-spectrum neurotoxic sprays that harm honeybees.
+
+---
+
+### Step 2: Match the Formulation to the Crop Stage
+1. **Flowering & Biological Protection:** For thrips and mites without harming honeybees or leaving harsh residues, apply [CCS-303](/products/ccs-303).
+2. **Early Vegetative Sucking Pest Surge:** When systemic knockdown of aphids, jassids, or whiteflies is required on vegetative foliage, evaluate [CRETA SUPER](/products/creta-super) (Imidacloprid 17.8% SL).
+3. **Combined Sucking & Chewing Pressure:** For severe mixed infestations, rotate modes of action using [AAKRAMAN](/products/aakraman) strictly as per label dosage and pre-harvest intervals.
+
+---
+
+### Step 3: Spray Application Best Practices
+- Use clean water (neutral pH 6.5–7.5) and hollow-cone nozzles for thorough underside leaf coverage.
+- Spray during cool hours (before 9:30 AM or after 4:30 PM) to minimize evaporation drift and protect beneficial insects.
+- Always wear protective gloves, mask, and eyewear as recommended by agrochemical safety standards.`
+  },
+  {
+    id: "guide-fungicide-resistance-blight-mildew-control",
+    title: "Fungicide Strategy & FRAC Resistance Management: Controlling Blight, Powdery Mildew & Anthracnose",
+    slug: "fungicide-resistance-management-blight-powdery-mildew-anthracnose",
+    excerpt: "Understand preventive vs. curative fungicides, dual-action strobilurin + triazole chemistry, and FRAC group rotation to stop early blight, late blight, and powdery mildew.",
+    category: "guide",
+    cover_image: "/assets/media/poster-jorawar-promo.jpg",
+    video_url: "/assets/media/promo-jorawar.mp4",
+    author: "Chitra Agronomy Research Desk",
+    published_at: "2026-11-18T09:00:00.000Z",
+    product_name: "JORAWAR, AZOTECH, DIFINE-25 & PICOXY ZOLE",
+    crop: "Potato, Tomato, Grapes, Chilli, Cumin & Groundnut",
+    location: "India",
+    tags: "Fungicides, FRAC Rotation, Early Blight, Powdery Mildew, Anthracnose, JORAWAR, Crop Protection",
+    meta_title: "Fungicide Guide: Blight, Powdery Mildew & FRAC Resistance Management | Chitra Crop Science",
+    meta_description: "Learn how preventive and systemic fungicides work, when to apply strobilurin + triazole blends like JORAWAR, and how FRAC rotation prevents fungal resistance.",
+    is_published: true,
+    faqs: [
+      {
+        question: "What is the difference between preventive and curative fungicide sprays?",
+        answer: "Preventive fungicides (such as contact protectants or QoI strobilurins) form a protective barrier before fungal spores germinate. Curative/systemic fungicides (such as DMI triazoles) penetrate plant tissue to stop early-stage fungal growth inside the leaf."
+      },
+      {
+        question: "Why are combination fungicides like Azoxystrobin + Tebuconazole effective against blight?",
+        answer: "Dual-mode combinations pair a strobilurin (QoI, FRAC Group 11) with a triazole (DMI, FRAC Group 3), delivering both spore-germination blockade and systemic curative control while reducing single-site resistance risk."
+      },
+      {
+        question: "How can farmers prevent cumin (jeera) and tomato blight during cloudy weather?",
+        answer: "Monitor humidity and dew buildup closely, avoid excessive nitrogen fertilization, ensure good field drainage, and apply a preventive fungicide spray prior to or at the very first symptom of leaf spot or blight."
+      }
+    ],
+    content: `## Stopping Fungal Diseases Before Yield Loss Occurs
+
+Fungal pathogens such as *Alternaria solani* (Early Blight), *Erysiphe* spp. (Powdery Mildew), *Colletotrichum* spp. (Anthracnose), and *Cercospora* (Tikka leaf spot) thrive whenever relative humidity exceeds 75% and night temperatures drop—conditions common in post-monsoon Kharif and winter Rabi crops across Gujarat and Rajasthan.
+
+Once visible necrotic lesions cover more than 10–15% of leaf area, photosynthetic capacity drops sharply. **Preventive timing and FRAC mode-of-action rotation** are therefore critical.
+
+---
+
+### Understanding Key Fungicide Classes
+- **QoI Strobilurins (FRAC Group 11):** Inhibit mitochondrial respiration in fungal spores, halting germination and early infection. Example: [AZOTECH](/products/azotech) (Azoxystrobin 23% SC).
+- **DMI Triazoles (FRAC Group 3):** Inhibit ergosterol biosynthesis in fungal cell membranes, providing systemic curative protection. Example: [DIFINE-25](/products/difine-25) (Difenoconazole 25% EC).
+- **Dual-Action Premixes (Group 11 + Group 3):** Combine preventive spore protection with systemic eradication, as seen in [JORAWAR](/products/jorawar) (Azoxystrobin 11% + Tebuconazole 18.3% SC) and [PICOXY ZOLE](/products/picoxy-zole) (Picoxystrobin 7% + Propiconazole 12% SC).
+
+---
+
+### Field-Proven Disease Management Checklist
+1. **Start Preventive in High-Risk Weather:** Apply a protectant or QoI+DMI spray when cloudy skies, fog, or morning dew persist for 2+ consecutive days.
+2. **Rotate FRAC Groups:** Never apply more than two consecutive sprays of the same single-site FRAC group; alternate with multi-site contact fungicides where appropriate.
+3. **Target Full Canopy Coverage:** Fungal spores settle on lower and inner leaves first—ensure adequate spray volume (150–200 L/acre depending on canopy size).`
+  },
+  {
+    id: "guide-weed-management-pre-post-emergence-herbicides",
+    title: "Scientific Weed Management: Pre-Emergence vs. Post-Emergence Herbicide Timing in Indian Crops",
+    slug: "scientific-weed-management-pre-emergence-post-emergence-herbicides",
+    excerpt: "Eliminate early crop-weed competition during the critical 15–45 DAS window using proper soil moisture, pre-emergence Pendimethalin, and selective post-emergence herbicides.",
+    category: "guide",
+    cover_image: "/assets/media/poster-range-showcase.jpg",
+    author: "Chitra Agronomy Research Desk",
+    published_at: "2026-11-15T09:00:00.000Z",
+    product_name: "PENDI-STOP, QUIZFOP-10, CHITMIZA & KILL-41",
+    crop: "Soybean, Groundnut, Cotton, Wheat & Maize",
+    location: "India",
+    tags: "Herbicides, Weed Control, Pre-Emergence, Post-Emergence, Critical Weed Period, HRAC",
+    meta_title: "Pre-Emergence vs Post-Emergence Herbicide Guide for Indian Farms | Chitra Crop Science",
+    meta_description: "Learn how to protect the critical weed-free period (15–45 DAS) in soybean, cotton, groundnut, and wheat with proper pre-emergence and post-emergence herbicides.",
+    is_published: true,
+    faqs: [
+      {
+        question: "What is the critical period of crop-weed competition?",
+        answer: "For most field crops like soybean, cotton, groundnut, and maize, the first 15 to 45 days after sowing (DAS) is the critical weed-free period. Uncontrolled weeds during this window can reduce final yield by 30% to 60%."
+      },
+      {
+        question: "When should pre-emergence herbicides like Pendimethalin be applied?",
+        answer: "Pre-emergence herbicides must be sprayed within 24 to 72 hours after sowing on a fine, clod-free seedbed with adequate soil moisture so the chemical forms an even herbicidal film on the soil surface."
+      },
+      {
+        question: "Which nozzle should be used for herbicide spraying?",
+        answer: "Always use a flat-fan or flood-jet nozzle at low pressure (not a hollow-cone insecticide nozzle) to ensure uniform droplet distribution and prevent spray drift onto neighboring sensitive crops."
+      }
+    ],
+    content: `## Protecting the Critical Weed-Free Window (15–45 DAS)
+
+Research by the **ICAR–Directorate of Weed Research (DWR)** shows that weeds compete most aggressively with crops for moisture, nitrogen, potassium, and sunlight during the **first 15 to 45 days after sowing (DAS)**. Delayed weeding after 45 DAS rarely recovers lost early vigor.
+
+---
+
+### 1. Pre-Emergence Herbicides (0–3 Days After Sowing)
+- **How They Work:** Create a thin chemical barrier in the top 1–2 cm of moist soil that stops germinating grassy and broadleaf weed seeds before they emerge.
+- **Solution:** [PENDI-STOP](/products/pendi-stop) (Pendimethalin 30% EC) applied within 48 hours of sowing on fine, moist soil.
+- **Key Rule:** Avoid disturbing the soil surface with inter-cultivation immediately after pre-emergence application.
+
+---
+
+### 2. Selective Post-Emergence Herbicides (15–25 DAS)
+- **Narrow-Leaf (Grassy) Weed Control:** In broadleaf crops such as soybean, cotton, and groundnut, selective systemic graminicides like [QUIZFOP-10](/products/quizfop-10) target active 2–4 leaf grassy weeds without harming the main crop.
+- **Broad-Spectrum Selective Control:** Products like [CHITMIZA](/products/chitmiza) address both grassy and broadleaf weeds at early growth stages when weeds are actively growing.
+
+---
+
+### 3. Non-Selective Bund & Pre-Sowing Burndown
+- For fallow land preparation, orchard inter-rows (directed spray with protective hood), or bunds, non-selective systemic herbicides such as [KILL-41](/products/kill-41) clear perennial and annual weeds prior to planting.
+
+---
+
+### Safe Herbicide Calibration Tips
+- Use a dedicated sprayer (or thoroughly triple-rinse with detergent/ammonia) so herbicide residues never contaminate fungicide or insecticide sprays.
+- Use a **flat-fan nozzle** and maintain steady walking speed for uniform per-acre coverage.`
+  },
+  {
+    id: "guide-balanced-plant-nutrition-npk-micronutrients-potash",
+    title: "Balanced Plant Nutrition: Water-Soluble NPK Grades, Chelated Micronutrients & Potash by Crop Stage",
+    slug: "balanced-plant-nutrition-water-soluble-npk-micronutrients-potash",
+    excerpt: "How to match 19:19:19, 13:40:13, chelated Zinc/Calcium, and Rhodophyte-derived Potash to vegetative, flowering, and grain-filling crop stages for maximum nutrient use efficiency.",
+    category: "guide",
+    cover_image: "/assets/media/poster-ccs-potash-promo.jpg",
+    video_url: "/assets/media/promo-ccs-potash.mp4",
+    author: "Chitra Agronomy Research Desk",
+    published_at: "2026-11-12T09:00:00.000Z",
+    product_name: "CHITRA NPK (19:19:19), CHITRA NPK (13:40:13), CHITRA ZINC & CCS POTASH",
+    crop: "All Field, Vegetable & Fruit Crops",
+    location: "India",
+    tags: "Fertilizers, Water Soluble NPK, Micronutrients, Zinc EDTA, Calcium, Potash, Plant Nutrition",
+    meta_title: "Crop-Stage Plant Nutrition Guide: NPK, Zinc, Calcium & Potash | Chitra Crop Science",
+    meta_description: "Match water-soluble NPK fertilizers (19:19:19, 13:40:13), chelated Zinc & Calcium, and bio-potash to each crop growth stage for higher yield and quality.",
+    is_published: true,
+    faqs: [
+      {
+        question: "When should NPK 19:19:19 vs NPK 13:40:13 be used?",
+        answer: "NPK 19:19:19 supplies balanced N-P-K during active vegetative growth. NPK 13:40:13 has high phosphorus (40%) and is ideal during early root establishment, transplanting, and pre-flowering bud initiation."
+      },
+      {
+        question: "Why are chelated (EDTA/glycine) micronutrients better than standard sulphate salts in alkaline soils?",
+        answer: "In high-pH calcareous soils common across Gujarat and Rajasthan, unchelated Zinc and Iron quickly precipitate and become unavailable to roots. Chelated micronutrients remain soluble and readily absorbed by both roots and foliage."
+      },
+      {
+        question: "What role does Potassium (Potash) play during fruit development?",
+        answer: "Potassium regulates stomatal opening, water balance, sugar translocation, and fruit firmness—directly improving fruit size, color, weight, and shelf life."
+      }
+    ],
+    content: `## Feeding the Crop Right at Every Growth Stage
+
+According to **FAO and ICAR Soil Health studies**, imbalanced urea-heavy fertilization reduces Nutrient Use Efficiency (NUE) and leaves crops vulnerable to lodging, flower drop, and pest attack. Matching water-soluble NPK, secondary nutrients (Calcium, Magnesium, Sulphur), and chelated micronutrients to each phenological stage maximizes both yield and produce quality.
+
+---
+
+### Stage 1: Root Establishment & Early Vegetative Growth
+- **Phosphorus & Balanced NPK:** High-phosphorus water-soluble grade [CHITRA NPK (13:40:13)](/products/chitra-npk-13-40-13) accelerates early root branching, while [CHITRA NPK (19:19:19)](/products/chitra-npk-19-19-19) fuels uniform vegetative canopy development.
+- **Zinc Deficiency Prevention:** Zinc is essential for auxin synthesis and internode elongation. In alkaline/calcareous soils, chelated [CHITRA ZINC](/products/chitra-zink) prevents "Khaira" and little-leaf symptoms.
+
+---
+
+### Stage 2: Flowering, Fruit Set & Cell Wall Strength
+- **Calcium & Boron Synergy:** Calcium strengthens cell walls against fruit cracking and blossom-end rot, while Boron supports pollen tube growth. Liquid [CHITRA CAL-11](/products/chitra-cal-11) delivers readily available calcium during fruit set.
+
+---
+
+### Stage 3: Fruit Sizing, Sugar Accumulation & Weight
+- **Potash & Water Balance:** Potassium drives carbohydrate movement from leaves into grains, bolls, and fruits. Explore rhodophyte-derived [CCS POTASH](/blog/ccs-potash-animation-balanced-nutrition-crop-growth) for cellular water balance, fruit shine, and higher market weight.`
+  },
+  {
+    id: "guide-pgr-biostimulants-flowering-stress-recovery",
+    title: "Using Bio-Stimulants & Plant Growth Regulators (PGRs) to Boost Flowering, Fruit Retention & Stress Recovery",
+    slug: "biostimulants-pgr-flowering-fruit-retention-stress-recovery",
+    excerpt: "How amino acids, humic-fulvic carbon, and targeted bio-stimulants reduce flower drop, restore stalled vegetative growth, and help crops recover from heat or moisture stress.",
+    category: "guide",
+    cover_image: "/assets/media/poster-flower-plus-promo.jpg",
+    video_url: "/assets/media/promo-flower-plus.mp4",
+    author: "Chitra Agronomy Research Desk",
+    published_at: "2026-11-10T09:00:00.000Z",
+    product_name: "FLOWER PLUS, FLO-AVTAR, MULTI POWER 55 & CCS-CARB ULTRA",
+    crop: "Pomegranate, Tomato, Chilli, Cotton, Groundnut & Pulses",
+    location: "India",
+    tags: "PGR, Bio-Stimulants, Flowering Booster, Fruit Setting, Flower Plus, Multi Power 55, Flo-Avtar",
+    meta_title: "Bio-Stimulants & PGR Guide: Flowering, Fruit Set & Stress Recovery | Chitra Crop Science",
+    meta_description: "Discover how amino acid bio-stimulants and organic carbon conditioners reduce flower drop, improve fruit setting, and help crops recover from heat and moisture stress.",
+    is_published: true,
+    faqs: [
+      {
+        question: "Why do crops drop flowers even after adequate NPK fertilization?",
+        answer: "Sudden temperature spikes, moisture stress, hormonal imbalance, or micronutrient gaps trigger abscission-layer formation at the flower stalk, causing premature flower drop."
+      },
+      {
+        question: "When should flowering boosters like Flower Plus or FLO-AVTAR be applied?",
+        answer: "Apply at the pre-flowering / pinhead bud stage and repeat 12–15 days later during early fruit set for stronger blossom retention and uniform fruit sizing."
+      },
+      {
+        question: "How can farmers restart stunted crop growth after waterlogging or heat stress?",
+        answer: "Combining root-zone organic carbon (CCS-CARB ULTRA) with a foliar amino-acid/vegetative bio-stimulant like Multi Power 55 helps restore root respiration and chlorophyll synthesis."
+      }
+    ],
+    content: `## Bridging the Gap Between Nutrition and Yield Potential
+
+Even well-fertilized crops frequently lose 20–40% of their potential yield to **abiotic stresses**—such as sudden heat waves, irregular irrigation, cold snaps, or post-transplanting shock. Bio-stimulants and Plant Growth Regulators (PGRs) help plants maintain metabolic momentum during these critical transitions.
+
+---
+
+### 1. Stopping Flower Drop & Improving Fruit Setting
+- **Amino Acids & Vitamins:** During flowering, plants spend high energy synthesizing proteins and pollen. Foliar nutrition with [FLOWER PLUS](/products/flower-plus) or [FLO-AVTAR](/products/flo-avtar) reduces flower abortion and supports uniform fruit setting in tomato, chilli, pomegranate, and pulses.
+
+---
+
+### 2. Restarting Stalled Vegetative Growth
+- When crops slow down due to transplanting shock, cloudy weather, or mild phytotoxicity, [MULTI POWER 55](/products/multi-power-55) supports rapid vegetative recovery, lush green foliage, and branching vigor.
+
+---
+
+### 3. Building Underground Root & Soil Resilience
+- Above-ground canopy health depends on active white feeder roots. Applying [CCS-CARB ULTRA](/products/ccs-carb-ultra) through drip or drenching enriches rhizosphere organic carbon, supporting continuous root regeneration and moisture retention.`
   }
 ];

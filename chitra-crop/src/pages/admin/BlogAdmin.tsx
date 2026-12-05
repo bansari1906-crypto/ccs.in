@@ -254,7 +254,11 @@ export default function BlogAdmin() {
         };
 
         updatedPosts = [newPost, ...posts];
-        toast.success("Post created and published successfully");
+        toast.success(
+          form.is_published
+            ? "Post created and published successfully"
+            : "Post saved as draft"
+        );
       }
 
       saveBlogPosts(updatedPosts);

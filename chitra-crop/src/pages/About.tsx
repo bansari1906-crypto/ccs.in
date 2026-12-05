@@ -57,6 +57,28 @@ const Section = ({ children, className = "" }) => {
 
 const About = () => {
   const siteUrl = "https://chitracropscience.in";
+
+  useEffect(() => {
+    document.title = "About Chitra Crop Science | Trusted Indian Agribusiness Since 2008";
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement("meta");
+      metaDesc.setAttribute("name", "description");
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute(
+      "content",
+      "Learn about Chitra Crop Science, founded in 2008 by Jethu Dan in Ahmedabad, Gujarat. Manufacturer of bio-fertilizers, biological crop defense, insecticides, fungicides, herbicides, and PGRs."
+    );
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", `${siteUrl}/about`);
+  }, []);
+
   const aboutSchema = {
     "@context": "https://schema.org",
     "@type": "AboutPage",

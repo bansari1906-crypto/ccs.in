@@ -1,4 +1,4 @@
-import djangoApi from "@/lib/djangoApi";
+import djangoApi from "@/services/djangoApi";
 import { addLead } from "@/lib/adminDataStore";
 
 export type InquirySource =

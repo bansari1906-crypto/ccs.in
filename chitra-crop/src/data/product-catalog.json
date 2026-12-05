@@ -18617,5 +18617,42 @@
       "Leaf Spot",
       "Fungal Diseases"
     ]
+  },
+  {
+    "id": "prod-ccs-potash",
+    "name": "CCS POTASH",
+    "slug": "ccs-potash",
+    "category": "FERTILIZER",
+    "subcategory": "BIO-POTASH",
+    "images": [
+      "/products/ccs potash.jpeg"
+    ],
+    "overview": "Potash derived from Rhodophytes (marine red algae) that enhances plant growth, improves nutrient uptake, and supports crop quality and yield.",
+    "description": "CCS POTASH by Chitra Crop Science is a specialized potash formulation derived from Rhodophytes (marine red algae). Designed to maintain cellular water balance and support nutrient translocation, it enhances plant growth, improves nutrient uptake, and supports produce quality and yield.",
+    "technicalName": "Potash Derived from Rhodophytes",
+    "composition": "Potash Derived from Rhodophytes",
+    "activeIngredient": "Rhodophyte-derived Potash",
+    "formulation": "Soluble Powder",
+    "packSizes": [
+      "48 gm"
+    ],
+    "benefits": [
+      "Enhances plant growth",
+      "Improves nutrient uptake",
+      "Supports quality and yield",
+      "Helps maintain cellular water balance"
+    ],
+    "key_benefits": [
+      "Enhances plant growth",
+      "Improves nutrient uptake",
+      "Supports quality and yield"
+    ],
+    "suitableCrops": [
+      "All Agricultural & Horticultural Crops"
+    ],
+    "applicationMethod": "Foliar Spray / Fertigation (Manufacturer Confirmation Required for Exact Dose)",
+    "dose": "Manufacturer Confirmation Required",
+    "seoTitle": "CCS POTASH - Rhodophyte-Derived Bio-Potash | Chitra Crop Science",
+    "seoDescription": "CCS POTASH derived from Rhodophytes by Chitra Crop Science enhances plant growth, improves nutrient uptake, and supports crop quality and yield."
   }
 ]

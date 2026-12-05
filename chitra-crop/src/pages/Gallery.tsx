@@ -1,6 +1,7 @@
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { Dialog, DialogContent, DialogTrigger } from "@/components/ui/dialog";
 import { Play, Building2, Video, Users, Sprout, LayoutGrid, Sparkles } from "lucide-react";
+import { SeoSchema } from "@/components/SeoSchema";
 
 // Media item definition
 interface MediaItem {
@@ -154,13 +155,30 @@ const localMedia: MediaItem[] = [
   { id: "whatsapp5", category: "fields", type: "image", src: "/assets/media/WhatsApp Image 2026-04-26 at 17.13.56.jpeg", caption: "Kisan Mela & Agricultural Exhibition" },
   { id: "whatsapp6", category: "fields", type: "image", src: "/assets/media/WhatsApp Image 2026-04-26 at 17.13.57.jpeg", caption: "Regional Agronomists Team" },
   
-  // ── Products, Research & Laboratory ───────────────────────────────────
+  // ── Products, Research & Promotional Posters ──────────────────────────
+  { id: "poster-range", category: "products", type: "image", src: "/assets/media/poster-range-showcase.jpg", caption: "Chitra Crop Science Complete Crop Protection & Nutrition Range Poster" },
+  { id: "poster-ccs-303", category: "products", type: "image", src: "/assets/media/poster-ccs-303-promo.jpg", caption: "CCS-303 — Sucking Pest, Thrips & Mites Defense (Honeybee Safe)" },
+  { id: "poster-ccs-carb", category: "products", type: "image", src: "/assets/media/poster-ccs-carb-ultra-promo.jpg", caption: "CCS-CARB ULTRA — Strong Roots & Plant Immunity Booster Poster" },
+  { id: "poster-jorawar", category: "products", type: "image", src: "/assets/media/poster-jorawar-promo.jpg", caption: "JORAWAR (Azoxystrobin 11% + Tebuconazole 18.3% SC) — Dual-Action Fungicide" },
+  { id: "poster-flower-plus", category: "products", type: "image", src: "/assets/media/poster-flower-plus-promo.jpg", caption: "Flower Plus — Amino Acids & Vitamins for Flowering & Fruit Setting" },
+  { id: "poster-ccs-potash", category: "products", type: "image", src: "/assets/media/poster-ccs-potash-promo.jpg", caption: "CCS POTASH — Rhodophyte-Derived Marine Potash for Fruit Shine & Weight" },
+  { id: "poster-flo-avtar", category: "products", type: "image", src: "/assets/media/poster-flo-avtar-promo.jpg", caption: "FLO-AVTAR Bio Stimulant — Higher Flowering & Yield Quality" },
+  { id: "poster-multi-power-55", category: "products", type: "image", src: "/assets/media/poster-multi-power-55-promo.jpg", caption: "Multi Power 55 Bio Stimulant — Vegetative Growth & Stress Relief" },
   { id: "1", category: "products", type: "image", src: "/assets/media/1.png", caption: "Chitra Crop Science Product Range" },
   { id: "AGROTRADER", category: "products", type: "image", src: "/assets/media/AGROTRADER.png", caption: "AgroTrader Distribution Network" },
   { id: "whatsapp3", category: "products", type: "image", src: "/assets/media/WhatsApp Image 2026-04-26 at 17.13.33.jpeg", caption: "Crop Science Formulation Display" },
   { id: "poster", category: "products", type: "image", src: "/assets/media/Green Modern Organic Fertilizer Promotion Poster Landscape.png", caption: "Organic Bio-Fertilizer Formulation Showcase" },
   { id: "PRODUCTFULLTRAY", category: "products", type: "image", src: "/assets/media/PRODUCT FULL TRAY.png", caption: "Certified Agrochemical Packaging" },
   { id: "PRODUCT1", category: "products", type: "image", src: "/assets/media/PRODUCT1.png", caption: "High-Yield Crop Nutrition Line" },
+
+  // ── Product Promotional & Explainer Videos ────────────────────────────
+  { id: "promo-ccs-303", category: "products", type: "video", src: "/assets/media/promo-ccs-303.mp4", poster: "/assets/media/poster-ccs-303-promo.jpg", caption: "CCS-303 Promotional Video — Biological Thrips & Mites Control" },
+  { id: "promo-jorawar", category: "products", type: "video", src: "/assets/media/promo-jorawar.mp4", poster: "/assets/media/poster-jorawar-promo.jpg", caption: "JORAWAR Promotional Video — Blight & Fungal Disease Control" },
+  { id: "promo-multi-power-55", category: "products", type: "video", src: "/assets/media/promo-multi-power-55.mp4", poster: "/assets/media/poster-multi-power-55-promo.jpg", caption: "Multi Power 55 Promotional Video — Vegetative Growth Booster" },
+  { id: "promo-ccs-carb", category: "products", type: "video", src: "/assets/media/promo-ccs-carb.mp4", poster: "/assets/media/poster-ccs-carb-ultra-promo.jpg", caption: "CCS-CARB ULTRA Promotional Video — Organic Carbon & Root Health" },
+  { id: "promo-flower-plus", category: "products", type: "video", src: "/assets/media/promo-flower-plus.mp4", poster: "/assets/media/poster-flower-plus-promo.jpg", caption: "Flower Plus Promotional Video — Fruit Setting & Retention" },
+  { id: "promo-ccs-potash", category: "products", type: "video", src: "/assets/media/promo-ccs-potash.mp4", poster: "/assets/media/poster-ccs-potash-promo.jpg", caption: "CCS POTASH Promotional Video — Balanced Crop Nutrition" },
+  { id: "promo-ratan-gold", category: "products", type: "video", src: "/assets/media/promo-ratan-gold.mp4", poster: "/assets/media/poster-ratan-gold.jpg", caption: "Ratan Gold Promotional Video — Root & Soil Vitality" },
 
   // Additional Videos
   { id: "video1", category: "reviews", type: "video", src: "/assets/media/WhatsApp Video 2026-04-26 at 17.13.14.mp4", caption: "Field Demonstration Footage" },
@@ -183,12 +201,42 @@ type FilterType = (typeof categories)[number]["id"];
 const Gallery = () => {
   const [selectedFilter, setSelectedFilter] = useState<FilterType>("all");
 
+  useEffect(() => {
+    document.title = "Photo & Video Gallery | Chitra Crop Science";
+    let metaDesc = document.querySelector('meta[name="description"]');
+    if (!metaDesc) {
+      metaDesc = document.createElement("meta");
+      metaDesc.setAttribute("name", "description");
+      document.head.appendChild(metaDesc);
+    }
+    metaDesc.setAttribute(
+      "content",
+      "Explore Chitra Crop Science promotional posters, 3D animated crop guides, farmer video testimonials, field visits, and our Ahmedabad Corporate Headquarters."
+    );
+    let canonical = document.querySelector('link[rel="canonical"]');
+    if (!canonical) {
+      canonical = document.createElement("link");
+      canonical.setAttribute("rel", "canonical");
+      document.head.appendChild(canonical);
+    }
+    canonical.setAttribute("href", "https://chitracropscience.in/gallery");
+  }, []);
+
+  const gallerySchema = {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: "Chitra Crop Science Photo & Video Gallery",
+    url: "https://chitracropscience.in/gallery",
+    description: "Product posters, promotional videos, 3D animated explainers, and farmer field demonstrations.",
+  };
+
   const filteredMedia = selectedFilter === "all"
     ? localMedia
     : localMedia.filter((item) => item.category === selectedFilter);
 
   return (
     <div className="container py-12 md:py-20">
+      <SeoSchema type="CollectionPage" data={gallerySchema} />
       {/* Page Header */}
       <div className="text-center max-w-3xl mx-auto mb-10">
         <span className="inline-block px-4 py-1.5 bg-primary/10 text-primary font-semibold text-xs rounded-full uppercase tracking-wider mb-3">
