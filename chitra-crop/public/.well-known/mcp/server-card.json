@@ -1,0 +1,44 @@
+{
+  "$schema": "https://modelcontextprotocol.io/schemas/server-card/v1.json",
+  "serverInfo": {
+    "name": "chitra-crop-science",
+    "version": "1.0.0",
+    "title": "Chitra Crop Science",
+    "description": "Official product catalog, agronomy knowledge base, and enquiry interface for Chitra Crop Science (chitracropscience.in)."
+  },
+  "name": "chitra-crop-science",
+  "version": "1.0.0",
+  "endpoint": "https://chitracropscience.in/",
+  "transport": {
+    "type": "webmcp",
+    "url": "https://chitracropscience.in/"
+  },
+  "capabilities": {
+    "tools": {
+      "listChanged": false
+    },
+    "resources": {
+      "subscribe": false,
+      "listChanged": false
+    }
+  },
+  "tools": [
+    {
+      "name": "search_products",
+      "description": "Search Chitra Crop Science agricultural products by name, category (INSECTICIDE, FUNGICIDE, HERBICIDE, PGR, FERTILIZER), crop, or pest/disease."
+    },
+    {
+      "name": "get_product_details",
+      "description": "Retrieve full specifications, technical name, composition, dosage, target crops, and pack sizes for a Chitra Crop Science product by slug or name."
+    },
+    {
+      "name": "get_company_contact",
+      "description": "Retrieve verified Chitra Crop Science headquarters address, phone, email, and dealer enquiry links."
+    },
+    {
+      "name": "submit_contact_enquiry",
+      "description": "Submit a product or dealership enquiry via the Chitra Crop Science contact form."
+    }
+  ],
+  "documentation": "https://chitracropscience.in/llms.txt"
+}

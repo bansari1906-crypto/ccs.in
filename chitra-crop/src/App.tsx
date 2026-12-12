@@ -28,7 +28,11 @@ import Home from "./pages/Home";
 import NotFound from "./pages/NotFound";
 import ProductDetail from "./pages/ProductDetail";
 import Products from "./pages/Products";
-import staticProductCatalog from "@/data/product-catalog.json";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfService from "./pages/TermsOfService";
+import { registerWebMcpTools } from "./lib/webMcp";
+
+registerWebMcpTools();
 
 const queryClient = new QueryClient();
 
@@ -67,6 +71,8 @@ const App = () => (
             <Route path="/gallery" element={<Gallery />} />
             <Route path="/contact" element={<Contact />} />
             <Route path="/checkout" element={<Checkout />} />
+            <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+            <Route path="/terms-of-service" element={<TermsOfService />} />
             <Route path="/auth" element={<Navigate to="/admin/login" replace />} />
             <Route path="/dashboard" element={<Navigate to="/admin" replace />} />
           </Route>

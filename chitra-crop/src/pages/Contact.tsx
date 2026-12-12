@@ -212,7 +212,14 @@ const Contact = () => {
         </div>
 
         {/* Right Column: Contact Form */}
-        <form onSubmit={submitContact} className="rounded-3xl border border-border bg-gradient-to-br from-card to-card/80 p-6 md:p-8 lg:p-10 shadow-soft">
+        <form
+          onSubmit={submitContact}
+          {...({
+            toolname: "submit_contact_enquiry",
+            tooldescription: "Submit a product, agronomy, or dealership enquiry to Chitra Crop Science.",
+          } as Record<string, string>)}
+          className="rounded-3xl border border-border bg-gradient-to-br from-card to-card/80 p-6 md:p-8 lg:p-10 shadow-soft"
+        >
           <h3 className="font-serif text-2xl md:text-3xl font-semibold">Send a message</h3>
           <p className="mt-2 text-sm text-muted-foreground">We'll respond within 24 hours</p>
           

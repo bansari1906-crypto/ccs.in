@@ -1,8 +1,46 @@
+ErrorDocument 404 /404.html
+
+<IfModule mod_mime.c>
+  AddType text/markdown .md
+  AddType application/json .json
+</IfModule>
+
+<FilesMatch "\.md$">
+  ForceType "text/markdown; charset=utf-8"
+</FilesMatch>
+
+<Files "llms.txt">
+  ForceType "text/plain; charset=utf-8"
+</Files>
+
+<Files "server-card.json">
+  ForceType "application/json; charset=utf-8"
+</Files>
+
+<IfModule mod_headers.c>
+  <Files "index.html">
+    Header set Link "</llms.txt>; rel=\"alternate\"; type=\"text/plain\", </index.md>; rel=\"alternate\"; type=\"text/markdown\""
+    Header append Vary Accept
+  </Files>
+</IfModule>
+
 <IfModule mod_rewrite.c>
   RewriteEngine On
   RewriteBase /
+
+  # Serve Markdown representation of homepage when requested via Accept: text/markdown
+  RewriteCond %{HTTP:Accept} text/markdown [NC]
+  RewriteRule ^$ /index.md [L]
+
+  # Serve existing files and directories directly (llms.txt, robots.txt, sitemap.xml, .well-known, assets, etc.)
   RewriteRule ^index\.html$ - [L]
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteRule . /index.html [L]
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+
+  # Known SPA routes -> /index.html
+  RewriteRule ^(about|products(/.*)?|blog(/.*)?|gallery|contact|checkout|privacy-policy|terms-of-service|auth|dashboard|admin(/.*)?)$ /index.html [L]
+
+  # Any other non-existent URL -> real HTTP 404
+  RewriteRule . - [R=404,L]
 </IfModule>

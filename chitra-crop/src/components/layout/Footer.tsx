@@ -65,12 +65,12 @@ const Footer = () => {
             </h4>
             <ul className="space-y-3 text-sm text-emerald-100">
               <li>
-                <Link to="#" className="hover:text-emerald-400 transition-colors">
+                <Link to="/privacy-policy" className="hover:text-emerald-400 transition-colors">
                   Privacy Policy
                 </Link>
               </li>
               <li>
-                <Link to="#" className="hover:text-emerald-400 transition-colors">
+                <Link to="/terms-of-service" className="hover:text-emerald-400 transition-colors">
                   Terms of Service
                 </Link>
               </li>

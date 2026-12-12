@@ -1,0 +1,24 @@
+# Chitra Crop Science
+
+> Chitra Crop Science is an Indian agribusiness manufacturer founded in 2008 by Jethu Dan, headquartered in Ahmedabad, Gujarat. We supply 147+ crop protection, bio-stimulant, plant growth regulator (PGR), and water-soluble fertilizer solutions across Gujarat, Rajasthan, Maharashtra, and India.
+
+## Company & Legal
+- [Home](https://chitracropscience.in/): Overview of Chitra Crop Science, flagship crop solutions, farmer reviews, and agronomy assistant.
+- [About Us](https://chitracropscience.in/about): Company history since 2008, leadership under Jethu Dan, and manufacturing mission.
+- [Contact Us](https://chitracropscience.in/contact): Corporate headquarters at B/904, Titanium Square, Thaltej, Ahmedabad (+91 80004 50380, chitracropscience22@gmail.com).
+- [Privacy Policy](https://chitracropscience.in/privacy-policy): Privacy practices for enquiries and website visitors.
+- [Terms of Service](https://chitracropscience.in/terms-of-service): Terms governing website use and agricultural product information.
+
+## Product Catalog
+- [All Products (147)](https://chitracropscience.in/products): Searchable catalog of insecticides, fungicides, herbicides, PGRs, and fertilizers.
+- [Insecticides](https://chitracropscience.in/products/insecticide): Crop protection against sucking pests, thrips, mites, and borers (including CCS-303, CRETA SUPER, AAKRAMAN).
+- [Fungicides](https://chitracropscience.in/products/fungicide): Preventive and systemic disease management (including JORAWAR, AZOTECH, DIFINE-25, PICOXY ZOLE).
+- [Herbicides](https://chitracropscience.in/products/herbicide): Pre-emergence and post-emergence weed control (including PENDI-STOP, QUIZFOP-10, CHITMIZA, KILL-41).
+- [Plant Growth Regulators (PGR)](https://chitracropscience.in/products/pgr): Flowering, fruit setting, root health, and bio-stimulants (including CCS-CARB ULTRA, FLOWER PLUS, FLO-AVTAR, MULTI POWER 55).
+- [Fertilizers](https://chitracropscience.in/products/fertilizer): Water-soluble NPK grades, chelated micronutrients, and bio-potash (including CHITRA NPK 19:19:19, 13:40:13, CCS POTASH, CHITRA ZINC).
+
+## Agronomy Resources & Media
+- [Agronomy Blog & Farmer Reviews](https://chitracropscience.in/blog): Field case studies, 3D animated crop nutrition explainers, and research-backed IPM/FRAC/HRAC guides.
+- [Photo & Video Gallery](https://chitracropscience.in/gallery): Product posters, promotional videos, farmer testimonials, and headquarters photos.
+- [Markdown Homepage](https://chitracropscience.in/index.md): Machine-readable Markdown representation of the homepage.
+- [Sitemap](https://chitracropscience.in/sitemap.xml): Complete XML sitemap of all pages, blogs, and products.

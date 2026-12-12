@@ -67,6 +67,18 @@
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://chitracropscience.in/privacy-policy</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
+    <loc>https://chitracropscience.in/terms-of-service</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.5</priority>
+  </url>
+  <url>
     <loc>https://chitracropscience.in/blog/ccs-potash-animation-balanced-nutrition-crop-growth</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>monthly</changefreq>
