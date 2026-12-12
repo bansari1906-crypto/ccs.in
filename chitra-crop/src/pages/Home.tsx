@@ -506,12 +506,17 @@ const Home = () => {
             ))}
           </div>
 
-          {/* View All Reviews Button */}
-          <div className="text-center mt-12">
+          {/* View All Reviews & Google Review Buttons */}
+          <div className="text-center mt-12 flex flex-wrap items-center justify-center gap-4">
             <Button asChild size="lg" className="rounded-full bg-emerald-700 hover:bg-emerald-800 text-white shadow-lg px-8">
               <Link to="/blog">
                 Explore All Farmer Stories and Reviews <ArrowRight className="ml-2 w-4 h-4" />
               </Link>
+            </Button>
+            <Button asChild size="lg" variant="outline" className="rounded-full border-emerald-600 text-emerald-800 hover:bg-emerald-50 px-8">
+              <a href="https://g.page/r/CX-IL9c5KG3KEBM/review" target="_blank" rel="noopener noreferrer">
+                ★ Review Us on Google
+              </a>
             </Button>
           </div>
         </div>

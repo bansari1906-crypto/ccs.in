@@ -207,6 +207,15 @@ const Contact = () => {
                   Open in Maps
                 </a>
               </Button>
+              <Button 
+                asChild 
+                variant="outline"
+                className="flex-1 border-emerald-600 text-emerald-800 hover:bg-emerald-50"
+              >
+                <a href={COMPANY_CONTACT.googleReviewLink} target="_blank" rel="noopener noreferrer">
+                  ★ Google Reviews
+                </a>
+              </Button>
             </div>
           </div>
         </div>
